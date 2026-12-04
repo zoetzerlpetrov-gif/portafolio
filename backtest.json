@@ -1,45 +1,45 @@
 {
- "generated_at": "2026-12-03T06:02:10.369652-06:00",
+ "generated_at": "2026-12-04T09:27:07.527039-06:00",
  "horizonte_dias": 21,
  "paso_dias": 5,
  "anios": 10,
  "tramo_prueba_anios": 3,
- "tickers": 551,
+ "tickers": 550,
  "comprar_y_mantener": {
-  "senales": 243337,
+  "senales": 242905,
   "acierto_pct": 55.6,
-  "retorno_medio_pct": 2.04,
+  "retorno_medio_pct": 1.72,
   "retorno_mediano_pct": 1.04
  },
  "reglas": {
   "tendencia_alcista": {
    "nombre": "Tendencia semanal alcista",
    "tipo": "alcista",
-   "senales": 101331,
+   "senales": 101183,
    "acierto_pct": 54.0,
    "retorno_medio_pct": 0.85,
-   "retorno_mediano_pct": 0.72
+   "retorno_mediano_pct": 0.73
   },
   "cerca_soporte": {
    "nombre": "A menos de 1 ATR del soporte",
    "tipo": "alcista",
-   "senales": 50610,
+   "senales": 50570,
    "acierto_pct": 56.5,
-   "retorno_medio_pct": 3.21,
-   "retorno_mediano_pct": 1.25
+   "retorno_medio_pct": 3.11,
+   "retorno_mediano_pct": 1.24
   },
   "doble_piso": {
    "nombre": "Doble piso confirmado",
    "tipo": "alcista",
-   "senales": 25236,
+   "senales": 25222,
    "acierto_pct": 54.0,
-   "retorno_medio_pct": 0.49,
-   "retorno_mediano_pct": 0.65
+   "retorno_medio_pct": 0.5,
+   "retorno_mediano_pct": 0.66
   },
   "arriba_sma200": {
    "nombre": "Arriba de la media de 200 días",
    "tipo": "alcista",
-   "senales": 152176,
+   "senales": 151927,
    "acierto_pct": 54.8,
    "retorno_medio_pct": 0.93,
    "retorno_mediano_pct": 0.83
@@ -47,23 +47,23 @@
   "rsi_sobreventa": {
    "nombre": "RSI(14) menor a 30",
    "tipo": "alcista",
-   "senales": 8470,
-   "acierto_pct": 61.7,
-   "retorno_medio_pct": 12.45,
-   "retorno_mediano_pct": 2.58
+   "senales": 8458,
+   "acierto_pct": 61.5,
+   "retorno_medio_pct": 2.88,
+   "retorno_mediano_pct": 2.53
   },
   "macd_positivo": {
    "nombre": "Histograma MACD positivo",
    "tipo": "alcista",
-   "senales": 123752,
+   "senales": 123511,
    "acierto_pct": 55.4,
-   "retorno_medio_pct": 1.72,
+   "retorno_medio_pct": 1.45,
    "retorno_mediano_pct": 1.0
   },
   "momentum_positivo": {
    "nombre": "Momentum 12-1 meses positivo",
    "tipo": "alcista",
-   "senales": 159350,
+   "senales": 159049,
    "acierto_pct": 55.3,
    "retorno_medio_pct": 1.1,
    "retorno_mediano_pct": 0.94
@@ -71,144 +71,144 @@
   "volumen_alto_al_alza": {
    "nombre": "Volumen relativo ≥ 1.5× en día de alza",
    "tipo": "alcista",
-   "senales": 12183,
-   "acierto_pct": 55.0,
-   "retorno_medio_pct": 1.3,
-   "retorno_mediano_pct": 0.96
+   "senales": 12310,
+   "acierto_pct": 55.2,
+   "retorno_medio_pct": 1.32,
+   "retorno_mediano_pct": 0.98
   },
   "mfi_sobreventa": {
    "nombre": "MFI(14) menor a 20",
    "tipo": "alcista",
-   "senales": 5978,
+   "senales": 5944,
    "acierto_pct": 56.2,
-   "retorno_medio_pct": 19.39,
+   "retorno_medio_pct": 5.72,
    "retorno_mediano_pct": 1.16
   },
   "comprar_anterior": {
    "nombre": "«Comprar» sin confirmaciones (versión anterior)",
    "tipo": "alcista",
-   "senales": 21361,
-   "acierto_pct": 54.6,
+   "senales": 21362,
+   "acierto_pct": 54.7,
    "retorno_medio_pct": 0.85,
-   "retorno_mediano_pct": 0.78
+   "retorno_mediano_pct": 0.79
   },
   "comprar": {
    "nombre": "«Comprar» con confirmaciones (RSI, momentum, volumen, 200 días)",
    "tipo": "alcista",
-   "senales": 5038,
-   "acierto_pct": 55.8,
+   "senales": 5048,
+   "acierto_pct": 55.6,
    "retorno_medio_pct": 0.97,
-   "retorno_mediano_pct": 0.98
+   "retorno_mediano_pct": 0.97
   },
   "rebote": {
    "nombre": "«Rebote»: RSI < 30 con el precio arriba de su media de 200 días",
    "tipo": "alcista",
-   "senales": 797,
-   "acierto_pct": 54.6,
-   "retorno_medio_pct": 0.71,
-   "retorno_mediano_pct": 0.82
+   "senales": 799,
+   "acierto_pct": 54.3,
+   "retorno_medio_pct": 0.63,
+   "retorno_mediano_pct": 0.76
   },
   "tendencia_bajista": {
    "nombre": "Tendencia semanal bajista",
    "tipo": "bajista",
-   "senales": 71482,
+   "senales": 71333,
    "acierto_pct": 41.7,
-   "retorno_medio_pct": 4.83,
+   "retorno_medio_pct": 3.74,
    "retorno_mediano_pct": 1.77
   },
   "cerca_resistencia": {
    "nombre": "A menos de 1 ATR de la resistencia",
    "tipo": "bajista",
-   "senales": 61597,
+   "senales": 61381,
    "acierto_pct": 45.1,
    "retorno_medio_pct": 0.95,
-   "retorno_mediano_pct": 0.88
+   "retorno_mediano_pct": 0.87
   },
   "doble_techo": {
    "nombre": "Doble techo confirmado",
    "tipo": "bajista",
-   "senales": 16696,
-   "acierto_pct": 41.2,
-   "retorno_medio_pct": 1.81,
-   "retorno_mediano_pct": 1.69
+   "senales": 16652,
+   "acierto_pct": 41.0,
+   "retorno_medio_pct": 1.83,
+   "retorno_mediano_pct": 1.7
   },
   "abajo_sma200": {
    "nombre": "Abajo de la media de 200 días",
    "tipo": "bajista",
-   "senales": 91161,
+   "senales": 90978,
    "acierto_pct": 42.7,
-   "retorno_medio_pct": 3.89,
+   "retorno_medio_pct": 3.04,
    "retorno_mediano_pct": 1.47
   },
   "rsi_sobrecompra": {
    "nombre": "RSI(14) mayor a 70",
    "tipo": "bajista",
-   "senales": 17381,
-   "acierto_pct": 45.8,
-   "retorno_medio_pct": 0.69,
-   "retorno_mediano_pct": 0.44
+   "senales": 17333,
+   "acierto_pct": 45.9,
+   "retorno_medio_pct": 0.72,
+   "retorno_mediano_pct": 0.45
   },
   "macd_negativo": {
    "nombre": "Histograma MACD negativo",
    "tipo": "bajista",
-   "senales": 119585,
+   "senales": 119394,
    "acierto_pct": 43.9,
-   "retorno_medio_pct": 2.37,
-   "retorno_mediano_pct": 1.09
+   "retorno_medio_pct": 2.0,
+   "retorno_mediano_pct": 1.08
   },
   "momentum_negativo": {
    "nombre": "Momentum 12-1 meses negativo",
    "tipo": "bajista",
-   "senales": 83833,
+   "senales": 83696,
    "acierto_pct": 43.6,
-   "retorno_medio_pct": 3.83,
-   "retorno_mediano_pct": 1.29
+   "retorno_medio_pct": 2.91,
+   "retorno_mediano_pct": 1.28
   },
   "volumen_alto_a_la_baja": {
    "nombre": "Volumen relativo ≥ 1.5× en día de baja",
    "tipo": "bajista",
-   "senales": 14054,
-   "acierto_pct": 41.2,
-   "retorno_medio_pct": 2.22,
-   "retorno_mediano_pct": 1.71
+   "senales": 14204,
+   "acierto_pct": 41.1,
+   "retorno_medio_pct": 4.59,
+   "retorno_mediano_pct": 1.75
   },
   "mfi_sobrecompra": {
    "nombre": "MFI(14) mayor a 80",
    "tipo": "bajista",
-   "senales": 9858,
-   "acierto_pct": 44.7,
-   "retorno_medio_pct": 1.01,
-   "retorno_mediano_pct": 0.78
+   "senales": 9825,
+   "acierto_pct": 44.9,
+   "retorno_medio_pct": 1.04,
+   "retorno_mediano_pct": 0.77
   },
   "precaucion_anterior": {
    "nombre": "«Precaución» sin confirmaciones (antes «vender»)",
    "tipo": "bajista",
-   "senales": 18447,
-   "acierto_pct": 41.5,
-   "retorno_medio_pct": 2.01,
-   "retorno_mediano_pct": 1.71
+   "senales": 18364,
+   "acierto_pct": 41.6,
+   "retorno_medio_pct": 1.99,
+   "retorno_mediano_pct": 1.69
   },
   "precaucion": {
    "nombre": "«Precaución» con confirmaciones (antes «vender»)",
    "tipo": "bajista",
-   "senales": 4408,
-   "acierto_pct": 41.2,
-   "retorno_medio_pct": 2.12,
-   "retorno_mediano_pct": 1.7
+   "senales": 4384,
+   "acierto_pct": 41.4,
+   "retorno_medio_pct": 2.09,
+   "retorno_mediano_pct": 1.69
   }
  },
  "aprendizaje": {
   "comprar_y_mantener": {
-   "senales": 161807,
-   "acierto_pct": 55.9,
-   "retorno_medio_pct": 2.42,
-   "retorno_mediano_pct": 1.1
+   "senales": 161512,
+   "acierto_pct": 55.8,
+   "retorno_medio_pct": 1.93,
+   "retorno_mediano_pct": 1.09
   },
   "reglas": {
    "tendencia_alcista": {
     "nombre": "Tendencia semanal alcista",
     "tipo": "alcista",
-    "senales": 66883,
+    "senales": 66780,
     "acierto_pct": 53.7,
     "retorno_medio_pct": 0.73,
     "retorno_mediano_pct": 0.66
@@ -216,15 +216,15 @@
    "cerca_soporte": {
     "nombre": "A menos de 1 ATR del soporte",
     "tipo": "alcista",
-    "senales": 33667,
+    "senales": 33629,
     "acierto_pct": 57.3,
-    "retorno_medio_pct": 4.19,
-    "retorno_mediano_pct": 1.42
+    "retorno_medio_pct": 4.03,
+    "retorno_mediano_pct": 1.4
    },
    "doble_piso": {
     "nombre": "Doble piso confirmado",
     "tipo": "alcista",
-    "senales": 17171,
+    "senales": 17146,
     "acierto_pct": 53.4,
     "retorno_medio_pct": 0.22,
     "retorno_mediano_pct": 0.56
@@ -232,760 +232,760 @@
    "arriba_sma200": {
     "nombre": "Arriba de la media de 200 días",
     "tipo": "alcista",
-    "senales": 99521,
+    "senales": 99362,
     "acierto_pct": 54.9,
-    "retorno_medio_pct": 0.82,
-    "retorno_mediano_pct": 0.85
+    "retorno_medio_pct": 0.81,
+    "retorno_mediano_pct": 0.83
    },
    "rsi_sobreventa": {
     "nombre": "RSI(14) menor a 30",
     "tipo": "alcista",
-    "senales": 5848,
-    "acierto_pct": 62.2,
-    "retorno_medio_pct": 16.8,
-    "retorno_mediano_pct": 2.74
+    "senales": 5832,
+    "acierto_pct": 61.9,
+    "retorno_medio_pct": 2.96,
+    "retorno_mediano_pct": 2.7
    },
    "macd_positivo": {
     "nombre": "Histograma MACD positivo",
     "tipo": "alcista",
-    "senales": 82380,
+    "senales": 82253,
     "acierto_pct": 55.9,
-    "retorno_medio_pct": 2.0,
-    "retorno_mediano_pct": 1.1
+    "retorno_medio_pct": 1.59,
+    "retorno_mediano_pct": 1.09
    },
    "momentum_positivo": {
     "nombre": "Momentum 12-1 meses positivo",
     "tipo": "alcista",
-    "senales": 104613,
-    "acierto_pct": 55.5,
-    "retorno_medio_pct": 0.99,
-    "retorno_mediano_pct": 0.96
+    "senales": 104361,
+    "acierto_pct": 55.4,
+    "retorno_medio_pct": 0.98,
+    "retorno_mediano_pct": 0.95
    },
    "volumen_alto_al_alza": {
     "nombre": "Volumen relativo ≥ 1.5× en día de alza",
     "tipo": "alcista",
-    "senales": 8217,
+    "senales": 8374,
     "acierto_pct": 54.2,
-    "retorno_medio_pct": 0.88,
-    "retorno_mediano_pct": 0.82
+    "retorno_medio_pct": 0.87,
+    "retorno_mediano_pct": 0.79
    },
    "mfi_sobreventa": {
     "nombre": "MFI(14) menor a 20",
     "tipo": "alcista",
-    "senales": 4081,
-    "acierto_pct": 56.0,
-    "retorno_medio_pct": 27.46,
-    "retorno_mediano_pct": 1.14
+    "senales": 4053,
+    "acierto_pct": 55.7,
+    "retorno_medio_pct": 7.4,
+    "retorno_mediano_pct": 1.07
    },
    "comprar_anterior": {
     "nombre": "«Comprar» sin confirmaciones (versión anterior)",
     "tipo": "alcista",
-    "senales": 13974,
+    "senales": 13973,
     "acierto_pct": 54.1,
-    "retorno_medio_pct": 0.64,
-    "retorno_mediano_pct": 0.72
+    "retorno_medio_pct": 0.63,
+    "retorno_mediano_pct": 0.71
    },
    "comprar": {
     "nombre": "«Comprar» con confirmaciones (RSI, momentum, volumen, 200 días)",
     "tipo": "alcista",
-    "senales": 3438,
-    "acierto_pct": 55.1,
-    "retorno_medio_pct": 0.68,
-    "retorno_mediano_pct": 0.86
+    "senales": 3436,
+    "acierto_pct": 54.7,
+    "retorno_medio_pct": 0.64,
+    "retorno_mediano_pct": 0.78
    },
    "rebote": {
     "nombre": "«Rebote»: RSI < 30 con el precio arriba de su media de 200 días",
     "tipo": "alcista",
-    "senales": 518,
-    "acierto_pct": 59.3,
-    "retorno_medio_pct": 0.94,
-    "retorno_mediano_pct": 1.51
+    "senales": 519,
+    "acierto_pct": 58.4,
+    "retorno_medio_pct": 0.76,
+    "retorno_mediano_pct": 1.35
    },
    "tendencia_bajista": {
     "nombre": "Tendencia semanal bajista",
     "tipo": "bajista",
-    "senales": 48098,
+    "senales": 47983,
     "acierto_pct": 40.4,
-    "retorno_medio_pct": 6.34,
+    "retorno_medio_pct": 4.72,
     "retorno_mediano_pct": 2.08
    },
    "cerca_resistencia": {
     "nombre": "A menos de 1 ATR de la resistencia",
     "tipo": "bajista",
-    "senales": 41371,
-    "acierto_pct": 45.0,
-    "retorno_medio_pct": 0.86,
-    "retorno_mediano_pct": 0.88
+    "senales": 41239,
+    "acierto_pct": 45.1,
+    "retorno_medio_pct": 0.85,
+    "retorno_mediano_pct": 0.86
    },
    "doble_techo": {
     "nombre": "Doble techo confirmado",
     "tipo": "bajista",
-    "senales": 10920,
-    "acierto_pct": 40.4,
-    "retorno_medio_pct": 1.85,
-    "retorno_mediano_pct": 1.89
+    "senales": 10886,
+    "acierto_pct": 40.2,
+    "retorno_medio_pct": 1.87,
+    "retorno_mediano_pct": 1.94
    },
    "abajo_sma200": {
     "nombre": "Abajo de la media de 200 días",
     "tipo": "bajista",
-    "senales": 62286,
+    "senales": 62150,
     "acierto_pct": 42.3,
-    "retorno_medio_pct": 4.98,
+    "retorno_medio_pct": 3.73,
     "retorno_mediano_pct": 1.61
    },
    "rsi_sobrecompra": {
     "nombre": "RSI(14) mayor a 70",
     "tipo": "bajista",
-    "senales": 10904,
-    "acierto_pct": 47.0,
-    "retorno_medio_pct": 0.4,
-    "retorno_mediano_pct": 0.32
+    "senales": 10885,
+    "acierto_pct": 47.2,
+    "retorno_medio_pct": 0.41,
+    "retorno_mediano_pct": 0.31
    },
    "macd_negativo": {
     "nombre": "Histograma MACD negativo",
     "tipo": "bajista",
-    "senales": 79427,
-    "acierto_pct": 43.8,
-    "retorno_medio_pct": 2.85,
-    "retorno_mediano_pct": 1.11
+    "senales": 79259,
+    "acierto_pct": 43.9,
+    "retorno_medio_pct": 2.29,
+    "retorno_mediano_pct": 1.09
    },
    "momentum_negativo": {
     "nombre": "Momentum 12-1 meses negativo",
     "tipo": "bajista",
-    "senales": 57185,
+    "senales": 57140,
     "acierto_pct": 43.1,
-    "retorno_medio_pct": 5.03,
-    "retorno_mediano_pct": 1.45
+    "retorno_medio_pct": 3.67,
+    "retorno_mediano_pct": 1.43
    },
    "volumen_alto_a_la_baja": {
     "nombre": "Volumen relativo ≥ 1.5× en día de baja",
     "tipo": "bajista",
-    "senales": 10016,
+    "senales": 10117,
     "acierto_pct": 40.6,
-    "retorno_medio_pct": 2.37,
-    "retorno_mediano_pct": 1.87
+    "retorno_medio_pct": 5.71,
+    "retorno_mediano_pct": 1.91
    },
    "mfi_sobrecompra": {
     "nombre": "MFI(14) mayor a 80",
     "tipo": "bajista",
-    "senales": 6494,
-    "acierto_pct": 44.8,
-    "retorno_medio_pct": 0.85,
-    "retorno_mediano_pct": 0.82
+    "senales": 6480,
+    "acierto_pct": 45.0,
+    "retorno_medio_pct": 0.88,
+    "retorno_mediano_pct": 0.77
    },
    "precaucion_anterior": {
     "nombre": "«Precaución» sin confirmaciones (antes «vender»)",
     "tipo": "bajista",
-    "senales": 12308,
-    "acierto_pct": 40.8,
-    "retorno_medio_pct": 2.0,
-    "retorno_mediano_pct": 1.84
+    "senales": 12255,
+    "acierto_pct": 41.0,
+    "retorno_medio_pct": 1.97,
+    "retorno_mediano_pct": 1.81
    },
    "precaucion": {
     "nombre": "«Precaución» con confirmaciones (antes «vender»)",
     "tipo": "bajista",
-    "senales": 3044,
-    "acierto_pct": 40.6,
-    "retorno_medio_pct": 2.22,
-    "retorno_mediano_pct": 1.96
+    "senales": 3018,
+    "acierto_pct": 40.7,
+    "retorno_medio_pct": 2.18,
+    "retorno_mediano_pct": 1.94
    }
   }
  },
  "prueba": {
   "comprar_y_mantener": {
-   "senales": 81530,
-   "acierto_pct": 54.9,
-   "retorno_medio_pct": 1.28,
-   "retorno_mediano_pct": 0.91
+   "senales": 81393,
+   "acierto_pct": 55.0,
+   "retorno_medio_pct": 1.3,
+   "retorno_mediano_pct": 0.94
   },
   "reglas": {
    "tendencia_alcista": {
     "nombre": "Tendencia semanal alcista",
     "tipo": "alcista",
-    "senales": 34448,
+    "senales": 34403,
     "acierto_pct": 54.7,
-    "retorno_medio_pct": 1.08,
-    "retorno_mediano_pct": 0.84
+    "retorno_medio_pct": 1.1,
+    "retorno_mediano_pct": 0.87
    },
    "cerca_soporte": {
     "nombre": "A menos de 1 ATR del soporte",
     "tipo": "alcista",
-    "senales": 16943,
-    "acierto_pct": 54.9,
-    "retorno_medio_pct": 1.26,
-    "retorno_mediano_pct": 0.94
+    "senales": 16941,
+    "acierto_pct": 55.0,
+    "retorno_medio_pct": 1.29,
+    "retorno_mediano_pct": 0.97
    },
    "doble_piso": {
     "nombre": "Doble piso confirmado",
     "tipo": "alcista",
-    "senales": 8065,
+    "senales": 8076,
     "acierto_pct": 55.3,
     "retorno_medio_pct": 1.08,
-    "retorno_mediano_pct": 0.83
+    "retorno_mediano_pct": 0.84
    },
    "arriba_sma200": {
     "nombre": "Arriba de la media de 200 días",
     "tipo": "alcista",
-    "senales": 52655,
-    "acierto_pct": 54.5,
-    "retorno_medio_pct": 1.13,
-    "retorno_mediano_pct": 0.8
+    "senales": 52565,
+    "acierto_pct": 54.6,
+    "retorno_medio_pct": 1.15,
+    "retorno_mediano_pct": 0.82
    },
    "rsi_sobreventa": {
     "nombre": "RSI(14) menor a 30",
     "tipo": "alcista",
-    "senales": 2622,
-    "acierto_pct": 60.5,
-    "retorno_medio_pct": 2.74,
-    "retorno_mediano_pct": 2.21
+    "senales": 2626,
+    "acierto_pct": 60.6,
+    "retorno_medio_pct": 2.72,
+    "retorno_mediano_pct": 2.23
    },
    "macd_positivo": {
     "nombre": "Histograma MACD positivo",
     "tipo": "alcista",
-    "senales": 41372,
-    "acierto_pct": 54.3,
-    "retorno_medio_pct": 1.16,
-    "retorno_mediano_pct": 0.8
+    "senales": 41258,
+    "acierto_pct": 54.4,
+    "retorno_medio_pct": 1.18,
+    "retorno_mediano_pct": 0.82
    },
    "momentum_positivo": {
     "nombre": "Momentum 12-1 meses positivo",
     "tipo": "alcista",
-    "senales": 54737,
-    "acierto_pct": 55.0,
-    "retorno_medio_pct": 1.3,
-    "retorno_mediano_pct": 0.9
+    "senales": 54688,
+    "acierto_pct": 55.1,
+    "retorno_medio_pct": 1.31,
+    "retorno_mediano_pct": 0.94
    },
    "volumen_alto_al_alza": {
     "nombre": "Volumen relativo ≥ 1.5× en día de alza",
     "tipo": "alcista",
-    "senales": 3966,
-    "acierto_pct": 56.8,
-    "retorno_medio_pct": 2.17,
-    "retorno_mediano_pct": 1.16
+    "senales": 3936,
+    "acierto_pct": 57.2,
+    "retorno_medio_pct": 2.29,
+    "retorno_mediano_pct": 1.36
    },
    "mfi_sobreventa": {
     "nombre": "MFI(14) menor a 20",
     "tipo": "alcista",
-    "senales": 1897,
-    "acierto_pct": 56.5,
-    "retorno_medio_pct": 2.02,
-    "retorno_mediano_pct": 1.22
+    "senales": 1891,
+    "acierto_pct": 57.3,
+    "retorno_medio_pct": 2.13,
+    "retorno_mediano_pct": 1.39
    },
    "comprar_anterior": {
     "nombre": "«Comprar» sin confirmaciones (versión anterior)",
     "tipo": "alcista",
-    "senales": 7387,
-    "acierto_pct": 55.6,
-    "retorno_medio_pct": 1.25,
-    "retorno_mediano_pct": 0.91
+    "senales": 7389,
+    "acierto_pct": 55.7,
+    "retorno_medio_pct": 1.26,
+    "retorno_mediano_pct": 0.95
    },
    "comprar": {
     "nombre": "«Comprar» con confirmaciones (RSI, momentum, volumen, 200 días)",
     "tipo": "alcista",
-    "senales": 1600,
-    "acierto_pct": 57.2,
-    "retorno_medio_pct": 1.62,
-    "retorno_mediano_pct": 1.24
+    "senales": 1612,
+    "acierto_pct": 57.4,
+    "retorno_medio_pct": 1.69,
+    "retorno_mediano_pct": 1.32
    },
    "rebote": {
     "nombre": "«Rebote»: RSI < 30 con el precio arriba de su media de 200 días",
     "tipo": "alcista",
-    "senales": 279,
-    "acierto_pct": 45.9,
-    "retorno_medio_pct": 0.28,
+    "senales": 280,
+    "acierto_pct": 46.8,
+    "retorno_medio_pct": 0.38,
     "retorno_mediano_pct": 0.0
    },
    "tendencia_bajista": {
     "nombre": "Tendencia semanal bajista",
     "tipo": "bajista",
-    "senales": 23384,
-    "acierto_pct": 44.4,
+    "senales": 23350,
+    "acierto_pct": 44.3,
     "retorno_medio_pct": 1.73,
-    "retorno_mediano_pct": 1.17
+    "retorno_mediano_pct": 1.19
    },
    "cerca_resistencia": {
     "nombre": "A menos de 1 ATR de la resistencia",
     "tipo": "bajista",
-    "senales": 20226,
+    "senales": 20142,
     "acierto_pct": 45.2,
-    "retorno_medio_pct": 1.14,
-    "retorno_mediano_pct": 0.87
+    "retorno_medio_pct": 1.16,
+    "retorno_mediano_pct": 0.9
    },
    "doble_techo": {
     "nombre": "Doble techo confirmado",
     "tipo": "bajista",
-    "senales": 5776,
+    "senales": 5766,
     "acierto_pct": 42.6,
-    "retorno_medio_pct": 1.73,
+    "retorno_medio_pct": 1.75,
     "retorno_mediano_pct": 1.31
    },
    "abajo_sma200": {
     "nombre": "Abajo de la media de 200 días",
     "tipo": "bajista",
-    "senales": 28875,
-    "acierto_pct": 43.7,
-    "retorno_medio_pct": 1.56,
-    "retorno_mediano_pct": 1.18
+    "senales": 28828,
+    "acierto_pct": 43.6,
+    "retorno_medio_pct": 1.57,
+    "retorno_mediano_pct": 1.19
    },
    "rsi_sobrecompra": {
     "nombre": "RSI(14) mayor a 70",
     "tipo": "bajista",
-    "senales": 6477,
-    "acierto_pct": 43.8,
-    "retorno_medio_pct": 1.19,
-    "retorno_mediano_pct": 0.62
+    "senales": 6448,
+    "acierto_pct": 43.7,
+    "retorno_medio_pct": 1.24,
+    "retorno_mediano_pct": 0.66
    },
    "macd_negativo": {
     "nombre": "Histograma MACD negativo",
     "tipo": "bajista",
-    "senales": 40158,
-    "acierto_pct": 44.0,
-    "retorno_medio_pct": 1.41,
-    "retorno_mediano_pct": 1.04
+    "senales": 40135,
+    "acierto_pct": 43.9,
+    "retorno_medio_pct": 1.42,
+    "retorno_mediano_pct": 1.06
    },
    "momentum_negativo": {
     "nombre": "Momentum 12-1 meses negativo",
     "tipo": "bajista",
-    "senales": 26648,
+    "senales": 26556,
     "acierto_pct": 44.9,
-    "retorno_medio_pct": 1.27,
-    "retorno_mediano_pct": 0.98
+    "retorno_medio_pct": 1.28,
+    "retorno_mediano_pct": 0.99
    },
    "volumen_alto_a_la_baja": {
     "nombre": "Volumen relativo ≥ 1.5× en día de baja",
     "tipo": "bajista",
-    "senales": 4038,
-    "acierto_pct": 42.5,
-    "retorno_medio_pct": 1.86,
-    "retorno_mediano_pct": 1.35
+    "senales": 4087,
+    "acierto_pct": 42.3,
+    "retorno_medio_pct": 1.83,
+    "retorno_mediano_pct": 1.38
    },
    "mfi_sobrecompra": {
     "nombre": "MFI(14) mayor a 80",
     "tipo": "bajista",
-    "senales": 3364,
-    "acierto_pct": 44.6,
-    "retorno_medio_pct": 1.3,
-    "retorno_mediano_pct": 0.74
+    "senales": 3345,
+    "acierto_pct": 44.7,
+    "retorno_medio_pct": 1.34,
+    "retorno_mediano_pct": 0.76
    },
    "precaucion_anterior": {
     "nombre": "«Precaución» sin confirmaciones (antes «vender»)",
     "tipo": "bajista",
-    "senales": 6139,
-    "acierto_pct": 42.7,
-    "retorno_medio_pct": 2.03,
+    "senales": 6109,
+    "acierto_pct": 42.8,
+    "retorno_medio_pct": 2.04,
     "retorno_mediano_pct": 1.45
    },
    "precaucion": {
     "nombre": "«Precaución» con confirmaciones (antes «vender»)",
     "tipo": "bajista",
-    "senales": 1364,
-    "acierto_pct": 42.4,
-    "retorno_medio_pct": 1.89,
-    "retorno_mediano_pct": 1.36
+    "senales": 1366,
+    "acierto_pct": 43.0,
+    "retorno_medio_pct": 1.88,
+    "retorno_mediano_pct": 1.15
    }
   }
  },
  "por_clase": {
   "etf": {
    "comprar_y_mantener": {
-    "senales": 8531,
-    "acierto_pct": 58.5,
-    "retorno_medio_pct": 0.92,
-    "retorno_mediano_pct": 0.92
+    "senales": 8532,
+    "acierto_pct": 58.6,
+    "retorno_medio_pct": 0.97,
+    "retorno_mediano_pct": 0.93
    },
    "reglas": {
     "tendencia_alcista": {
      "nombre": "Tendencia semanal alcista",
      "tipo": "alcista",
-     "senales": 2998,
-     "acierto_pct": 59.2,
-     "retorno_medio_pct": 0.85,
-     "retorno_mediano_pct": 0.88
+     "senales": 3003,
+     "acierto_pct": 58.9,
+     "retorno_medio_pct": 0.9,
+     "retorno_mediano_pct": 0.93
     },
     "cerca_soporte": {
      "nombre": "A menos de 1 ATR del soporte",
      "tipo": "alcista",
-     "senales": 1530,
-     "acierto_pct": 59.1,
+     "senales": 1572,
+     "acierto_pct": 58.5,
      "retorno_medio_pct": 1.2,
-     "retorno_mediano_pct": 1.21
+     "retorno_mediano_pct": 1.1
     },
     "doble_piso": {
      "nombre": "Doble piso confirmado",
      "tipo": "alcista",
-     "senales": 1097,
-     "acierto_pct": 57.0,
-     "retorno_medio_pct": 0.43,
-     "retorno_mediano_pct": 0.7
+     "senales": 1111,
+     "acierto_pct": 56.6,
+     "retorno_medio_pct": 0.36,
+     "retorno_mediano_pct": 0.68
     },
     "arriba_sma200": {
      "nombre": "Arriba de la media de 200 días",
      "tipo": "alcista",
-     "senales": 6010,
-     "acierto_pct": 59.0,
-     "retorno_medio_pct": 0.72,
+     "senales": 6005,
+     "acierto_pct": 59.1,
+     "retorno_medio_pct": 0.79,
      "retorno_mediano_pct": 0.9
     },
     "rsi_sobreventa": {
      "nombre": "RSI(14) menor a 30",
      "tipo": "alcista",
-     "senales": 228,
-     "acierto_pct": 58.8,
-     "retorno_medio_pct": 1.73,
-     "retorno_mediano_pct": 1.29
+     "senales": 230,
+     "acierto_pct": 58.7,
+     "retorno_medio_pct": 1.7,
+     "retorno_mediano_pct": 1.59
     },
     "macd_positivo": {
      "nombre": "Histograma MACD positivo",
      "tipo": "alcista",
-     "senales": 4213,
-     "acierto_pct": 57.3,
-     "retorno_medio_pct": 0.82,
-     "retorno_mediano_pct": 0.77
+     "senales": 4186,
+     "acierto_pct": 57.2,
+     "retorno_medio_pct": 0.84,
+     "retorno_mediano_pct": 0.75
     },
     "momentum_positivo": {
      "nombre": "Momentum 12-1 meses positivo",
      "tipo": "alcista",
-     "senales": 6203,
+     "senales": 6170,
      "acierto_pct": 59.2,
-     "retorno_medio_pct": 0.88,
-     "retorno_mediano_pct": 0.97
+     "retorno_medio_pct": 0.93,
+     "retorno_mediano_pct": 0.98
     },
     "volumen_alto_al_alza": {
      "nombre": "Volumen relativo ≥ 1.5× en día de alza",
      "tipo": "alcista",
-     "senales": 499,
-     "acierto_pct": 56.1,
-     "retorno_medio_pct": 0.52,
-     "retorno_mediano_pct": 0.56
+     "senales": 539,
+     "acierto_pct": 55.5,
+     "retorno_medio_pct": 0.95,
+     "retorno_mediano_pct": 0.6
     },
     "mfi_sobreventa": {
      "nombre": "MFI(14) menor a 20",
      "tipo": "alcista",
-     "senales": 492,
-     "acierto_pct": 52.6,
-     "retorno_medio_pct": 0.96,
-     "retorno_mediano_pct": 0.5
+     "senales": 497,
+     "acierto_pct": 53.7,
+     "retorno_medio_pct": 1.07,
+     "retorno_mediano_pct": 0.44
     },
     "comprar_anterior": {
      "nombre": "«Comprar» sin confirmaciones (versión anterior)",
      "tipo": "alcista",
-     "senales": 644,
+     "senales": 668,
      "acierto_pct": 62.0,
-     "retorno_medio_pct": 1.08,
-     "retorno_mediano_pct": 1.19
+     "retorno_medio_pct": 1.26,
+     "retorno_mediano_pct": 1.18
     },
     "comprar": {
      "nombre": "«Comprar» con confirmaciones (RSI, momentum, volumen, 200 días)",
      "tipo": "alcista",
-     "senales": 152,
-     "acierto_pct": 62.5,
-     "retorno_medio_pct": 1.15,
-     "retorno_mediano_pct": 1.35
+     "senales": 156,
+     "acierto_pct": 60.9,
+     "retorno_medio_pct": 1.41,
+     "retorno_mediano_pct": 1.32
     },
     "rebote": {
      "nombre": "«Rebote»: RSI < 30 con el precio arriba de su media de 200 días",
      "tipo": "alcista",
-     "senales": 23,
-     "acierto_pct": 52.2,
-     "retorno_medio_pct": -0.94,
-     "retorno_mediano_pct": 0.75
+     "senales": 24,
+     "acierto_pct": 50.0,
+     "retorno_medio_pct": -2.03,
+     "retorno_mediano_pct": 0.23
     },
     "tendencia_bajista": {
      "nombre": "Tendencia semanal bajista",
      "tipo": "bajista",
-     "senales": 1608,
-     "acierto_pct": 38.7,
-     "retorno_medio_pct": 1.94,
-     "retorno_mediano_pct": 1.93
+     "senales": 1611,
+     "acierto_pct": 38.1,
+     "retorno_medio_pct": 1.96,
+     "retorno_mediano_pct": 2.02
     },
     "cerca_resistencia": {
      "nombre": "A menos de 1 ATR de la resistencia",
      "tipo": "bajista",
-     "senales": 2229,
-     "acierto_pct": 40.9,
-     "retorno_medio_pct": 0.66,
-     "retorno_mediano_pct": 0.92
+     "senales": 2192,
+     "acierto_pct": 41.5,
+     "retorno_medio_pct": 0.68,
+     "retorno_mediano_pct": 0.83
     },
     "doble_techo": {
      "nombre": "Doble techo confirmado",
      "tipo": "bajista",
-     "senales": 480,
-     "acierto_pct": 44.0,
-     "retorno_medio_pct": 1.05,
-     "retorno_mediano_pct": 0.93
+     "senales": 468,
+     "acierto_pct": 41.9,
+     "retorno_medio_pct": 1.21,
+     "retorno_mediano_pct": 0.98
     },
     "abajo_sma200": {
      "nombre": "Abajo de la media de 200 días",
      "tipo": "bajista",
-     "senales": 2521,
-     "acierto_pct": 41.7,
-     "retorno_medio_pct": 1.41,
-     "retorno_mediano_pct": 0.98
+     "senales": 2527,
+     "acierto_pct": 41.8,
+     "retorno_medio_pct": 1.4,
+     "retorno_mediano_pct": 0.99
     },
     "rsi_sobrecompra": {
      "nombre": "RSI(14) mayor a 70",
      "tipo": "bajista",
-     "senales": 650,
-     "acierto_pct": 35.8,
-     "retorno_medio_pct": 0.62,
-     "retorno_mediano_pct": 0.05
+     "senales": 647,
+     "acierto_pct": 37.4,
+     "retorno_medio_pct": 0.86,
+     "retorno_mediano_pct": 0.0
     },
     "macd_negativo": {
      "nombre": "Histograma MACD negativo",
      "tipo": "bajista",
-     "senales": 4318,
+     "senales": 4346,
      "acierto_pct": 38.0,
-     "retorno_medio_pct": 1.02,
-     "retorno_mediano_pct": 1.15
+     "retorno_medio_pct": 1.08,
+     "retorno_mediano_pct": 1.13
     },
     "momentum_negativo": {
      "nombre": "Momentum 12-1 meses negativo",
      "tipo": "bajista",
-     "senales": 2327,
-     "acierto_pct": 42.5,
-     "retorno_medio_pct": 1.04,
-     "retorno_mediano_pct": 0.84
+     "senales": 2359,
+     "acierto_pct": 42.3,
+     "retorno_medio_pct": 1.06,
+     "retorno_mediano_pct": 0.8
     },
     "volumen_alto_a_la_baja": {
      "nombre": "Volumen relativo ≥ 1.5× en día de baja",
      "tipo": "bajista",
-     "senales": 596,
-     "acierto_pct": 36.7,
-     "retorno_medio_pct": 1.85,
-     "retorno_mediano_pct": 1.81
+     "senales": 614,
+     "acierto_pct": 33.2,
+     "retorno_medio_pct": 2.32,
+     "retorno_mediano_pct": 2.27
     },
     "mfi_sobrecompra": {
      "nombre": "MFI(14) mayor a 80",
      "tipo": "bajista",
-     "senales": 529,
-     "acierto_pct": 44.0,
-     "retorno_medio_pct": 0.48,
-     "retorno_mediano_pct": 0.3
+     "senales": 513,
+     "acierto_pct": 47.4,
+     "retorno_medio_pct": 0.5,
+     "retorno_mediano_pct": 0.14
     },
     "precaucion_anterior": {
      "nombre": "«Precaución» sin confirmaciones (antes «vender»)",
      "tipo": "bajista",
      "senales": 426,
-     "acierto_pct": 41.5,
-     "retorno_medio_pct": 1.53,
-     "retorno_mediano_pct": 1.8
+     "acierto_pct": 40.1,
+     "retorno_medio_pct": 1.63,
+     "retorno_mediano_pct": 1.74
     },
     "precaucion": {
      "nombre": "«Precaución» con confirmaciones (antes «vender»)",
      "tipo": "bajista",
-     "senales": 80,
-     "acierto_pct": 36.2,
-     "retorno_medio_pct": 2.06,
-     "retorno_mediano_pct": 2.74
+     "senales": 76,
+     "acierto_pct": 34.2,
+     "retorno_medio_pct": 2.88,
+     "retorno_mediano_pct": 2.8
     }
    }
   },
   "cripto": {
    "comprar_y_mantener": {
-    "senales": 5615,
-    "acierto_pct": 47.0,
-    "retorno_medio_pct": 4.77,
-    "retorno_mediano_pct": -1.25
+    "senales": 5616,
+    "acierto_pct": 46.8,
+    "retorno_medio_pct": 4.75,
+    "retorno_mediano_pct": -1.26
    },
    "reglas": {
     "tendencia_alcista": {
      "nombre": "Tendencia semanal alcista",
      "tipo": "alcista",
-     "senales": 2386,
-     "acierto_pct": 45.0,
-     "retorno_medio_pct": 6.24,
-     "retorno_mediano_pct": -2.17
+     "senales": 2379,
+     "acierto_pct": 44.9,
+     "retorno_medio_pct": 6.21,
+     "retorno_mediano_pct": -2.26
     },
     "cerca_soporte": {
      "nombre": "A menos de 1 ATR del soporte",
      "tipo": "alcista",
-     "senales": 1482,
-     "acierto_pct": 45.2,
-     "retorno_medio_pct": 1.95,
-     "retorno_mediano_pct": -2.02
+     "senales": 1456,
+     "acierto_pct": 44.6,
+     "retorno_medio_pct": 1.78,
+     "retorno_mediano_pct": -2.28
     },
     "doble_piso": {
      "nombre": "Doble piso confirmado",
      "tipo": "alcista",
-     "senales": 186,
-     "acierto_pct": 52.2,
-     "retorno_medio_pct": 10.09,
-     "retorno_mediano_pct": 1.24
+     "senales": 184,
+     "acierto_pct": 51.6,
+     "retorno_medio_pct": 10.21,
+     "retorno_mediano_pct": 1.18
     },
     "arriba_sma200": {
      "nombre": "Arriba de la media de 200 días",
      "tipo": "alcista",
      "senales": 2564,
-     "acierto_pct": 45.9,
+     "acierto_pct": 46.0,
      "retorno_medio_pct": 7.23,
-     "retorno_mediano_pct": -1.56
+     "retorno_mediano_pct": -1.53
     },
     "rsi_sobreventa": {
      "nombre": "RSI(14) menor a 30",
      "tipo": "alcista",
-     "senales": 223,
-     "acierto_pct": 56.1,
-     "retorno_medio_pct": 5.43,
-     "retorno_mediano_pct": 2.81
+     "senales": 227,
+     "acierto_pct": 54.2,
+     "retorno_medio_pct": 5.01,
+     "retorno_mediano_pct": 2.3
     },
     "macd_positivo": {
      "nombre": "Histograma MACD positivo",
      "tipo": "alcista",
-     "senales": 2924,
-     "acierto_pct": 49.1,
-     "retorno_medio_pct": 6.24,
-     "retorno_mediano_pct": -0.32
+     "senales": 2923,
+     "acierto_pct": 48.8,
+     "retorno_medio_pct": 6.2,
+     "retorno_mediano_pct": -0.36
     },
     "momentum_positivo": {
      "nombre": "Momentum 12-1 meses positivo",
      "tipo": "alcista",
-     "senales": 2890,
+     "senales": 2891,
      "acierto_pct": 46.4,
-     "retorno_medio_pct": 6.65,
-     "retorno_mediano_pct": -1.35
+     "retorno_medio_pct": 6.63,
+     "retorno_mediano_pct": -1.3
     },
     "volumen_alto_al_alza": {
      "nombre": "Volumen relativo ≥ 1.5× en día de alza",
      "tipo": "alcista",
-     "senales": 407,
-     "acierto_pct": 51.4,
-     "retorno_medio_pct": 13.43,
-     "retorno_mediano_pct": 0.8
+     "senales": 409,
+     "acierto_pct": 50.6,
+     "retorno_medio_pct": 12.92,
+     "retorno_mediano_pct": 0.29
     },
     "mfi_sobreventa": {
      "nombre": "MFI(14) menor a 20",
      "tipo": "alcista",
-     "senales": 118,
-     "acierto_pct": 41.5,
-     "retorno_medio_pct": 0.12,
-     "retorno_mediano_pct": -2.99
+     "senales": 120,
+     "acierto_pct": 42.5,
+     "retorno_medio_pct": 0.47,
+     "retorno_mediano_pct": -2.2
     },
     "comprar_anterior": {
      "nombre": "«Comprar» sin confirmaciones (versión anterior)",
      "tipo": "alcista",
-     "senales": 415,
-     "acierto_pct": 47.2,
-     "retorno_medio_pct": 5.59,
-     "retorno_mediano_pct": -1.22
+     "senales": 404,
+     "acierto_pct": 47.3,
+     "retorno_medio_pct": 5.31,
+     "retorno_mediano_pct": -1.71
     },
     "comprar": {
      "nombre": "«Comprar» con confirmaciones (RSI, momentum, volumen, 200 días)",
      "tipo": "alcista",
-     "senales": 65,
-     "acierto_pct": 44.6,
-     "retorno_medio_pct": 4.61,
-     "retorno_mediano_pct": -2.27
+     "senales": 61,
+     "acierto_pct": 47.5,
+     "retorno_medio_pct": 5.61,
+     "retorno_mediano_pct": -2.34
     },
     "rebote": {
      "nombre": "«Rebote»: RSI < 30 con el precio arriba de su media de 200 días",
      "tipo": "alcista",
-     "senales": 7,
-     "acierto_pct": 42.9,
-     "retorno_medio_pct": 2.5,
-     "retorno_mediano_pct": -4.82
+     "senales": 6,
+     "acierto_pct": 33.3,
+     "retorno_medio_pct": -3.34,
+     "retorno_mediano_pct": -8.6
     },
     "tendencia_bajista": {
      "nombre": "Tendencia semanal bajista",
      "tipo": "bajista",
-     "senales": 2616,
-     "acierto_pct": 52.1,
-     "retorno_medio_pct": 2.48,
-     "retorno_mediano_pct": -0.84
+     "senales": 2621,
+     "acierto_pct": 52.3,
+     "retorno_medio_pct": 2.47,
+     "retorno_mediano_pct": -0.81
     },
     "cerca_resistencia": {
      "nombre": "A menos de 1 ATR de la resistencia",
      "tipo": "bajista",
-     "senales": 1115,
-     "acierto_pct": 54.0,
-     "retorno_medio_pct": 6.12,
-     "retorno_mediano_pct": -1.51
+     "senales": 1111,
+     "acierto_pct": 53.9,
+     "retorno_medio_pct": 6.26,
+     "retorno_mediano_pct": -1.56
     },
     "doble_techo": {
      "nombre": "Doble techo confirmado",
      "tipo": "bajista",
-     "senales": 295,
-     "acierto_pct": 56.6,
-     "retorno_medio_pct": -0.33,
-     "retorno_mediano_pct": -3.04
+     "senales": 291,
+     "acierto_pct": 58.1,
+     "retorno_medio_pct": -0.41,
+     "retorno_mediano_pct": -3.38
     },
     "abajo_sma200": {
      "nombre": "Abajo de la media de 200 días",
      "tipo": "bajista",
-     "senales": 3051,
-     "acierto_pct": 52.1,
-     "retorno_medio_pct": 2.7,
-     "retorno_mediano_pct": -0.84
+     "senales": 3052,
+     "acierto_pct": 52.5,
+     "retorno_medio_pct": 2.66,
+     "retorno_mediano_pct": -0.96
     },
     "rsi_sobrecompra": {
      "nombre": "RSI(14) mayor a 70",
      "tipo": "bajista",
-     "senales": 427,
+     "senales": 434,
      "acierto_pct": 42.9,
-     "retorno_medio_pct": 15.46,
-     "retorno_mediano_pct": 4.05
+     "retorno_medio_pct": 15.2,
+     "retorno_mediano_pct": 3.95
     },
     "macd_negativo": {
      "nombre": "Histograma MACD negativo",
      "tipo": "bajista",
-     "senales": 2691,
+     "senales": 2693,
      "acierto_pct": 55.3,
      "retorno_medio_pct": 3.17,
-     "retorno_mediano_pct": -2.17
+     "retorno_mediano_pct": -2.1
     },
     "momentum_negativo": {
      "nombre": "Momentum 12-1 meses negativo",
      "tipo": "bajista",
      "senales": 2725,
-     "acierto_pct": 52.3,
-     "retorno_medio_pct": 2.78,
-     "retorno_mediano_pct": -1.12
+     "acierto_pct": 52.7,
+     "retorno_medio_pct": 2.75,
+     "retorno_mediano_pct": -1.17
     },
     "volumen_alto_a_la_baja": {
      "nombre": "Volumen relativo ≥ 1.5× en día de baja",
      "tipo": "bajista",
-     "senales": 284,
-     "acierto_pct": 50.7,
-     "retorno_medio_pct": 13.24,
-     "retorno_mediano_pct": -0.27
+     "senales": 285,
+     "acierto_pct": 53.0,
+     "retorno_medio_pct": 12.8,
+     "retorno_mediano_pct": -0.92
     },
     "mfi_sobrecompra": {
      "nombre": "MFI(14) mayor a 80",
      "tipo": "bajista",
-     "senales": 263,
-     "acierto_pct": 44.5,
-     "retorno_medio_pct": 14.81,
-     "retorno_mediano_pct": 3.99
+     "senales": 270,
+     "acierto_pct": 43.0,
+     "retorno_medio_pct": 14.85,
+     "retorno_mediano_pct": 4.56
     },
     "precaucion_anterior": {
      "nombre": "«Precaución» sin confirmaciones (antes «vender»)",
      "tipo": "bajista",
-     "senales": 556,
-     "acierto_pct": 52.5,
-     "retorno_medio_pct": 2.68,
-     "retorno_mediano_pct": -1.32
+     "senales": 553,
+     "acierto_pct": 53.3,
+     "retorno_medio_pct": 2.67,
+     "retorno_mediano_pct": -1.33
     },
     "precaucion": {
      "nombre": "«Precaución» con confirmaciones (antes «vender»)",
      "tipo": "bajista",
-     "senales": 185,
-     "acierto_pct": 49.7,
-     "retorno_medio_pct": 3.57,
-     "retorno_mediano_pct": 0.04
+     "senales": 184,
+     "acierto_pct": 50.0,
+     "retorno_medio_pct": 3.09,
+     "retorno_mediano_pct": -0.01
     }
    }
   },
   "accion": {
    "comprar_y_mantener": {
-    "senales": 229191,
+    "senales": 228757,
     "acierto_pct": 55.7,
-    "retorno_medio_pct": 2.01,
+    "retorno_medio_pct": 1.67,
     "retorno_mediano_pct": 1.07
    },
    "reglas": {
     "tendencia_alcista": {
      "nombre": "Tendencia semanal alcista",
      "tipo": "alcista",
-     "senales": 95947,
+     "senales": 95801,
      "acierto_pct": 54.1,
      "retorno_medio_pct": 0.72,
      "retorno_mediano_pct": 0.74
@@ -993,23 +993,23 @@
     "cerca_soporte": {
      "nombre": "A menos de 1 ATR del soporte",
      "tipo": "alcista",
-     "senales": 47598,
+     "senales": 47542,
      "acierto_pct": 56.8,
-     "retorno_medio_pct": 3.32,
+     "retorno_medio_pct": 3.21,
      "retorno_mediano_pct": 1.3
     },
     "doble_piso": {
      "nombre": "Doble piso confirmado",
      "tipo": "alcista",
-     "senales": 23953,
+     "senales": 23927,
      "acierto_pct": 53.9,
-     "retorno_medio_pct": 0.42,
+     "retorno_medio_pct": 0.43,
      "retorno_mediano_pct": 0.65
     },
     "arriba_sma200": {
      "nombre": "Arriba de la media de 200 días",
      "tipo": "alcista",
-     "senales": 143602,
+     "senales": 143358,
      "acierto_pct": 54.8,
      "retorno_medio_pct": 0.82,
      "retorno_mediano_pct": 0.84
@@ -1017,23 +1017,23 @@
     "rsi_sobreventa": {
      "nombre": "RSI(14) menor a 30",
      "tipo": "alcista",
-     "senales": 8019,
-     "acierto_pct": 61.9,
-     "retorno_medio_pct": 12.95,
-     "retorno_mediano_pct": 2.63
+     "senales": 8001,
+     "acierto_pct": 61.8,
+     "retorno_medio_pct": 2.86,
+     "retorno_mediano_pct": 2.57
     },
     "macd_positivo": {
      "nombre": "Histograma MACD positivo",
      "tipo": "alcista",
-     "senales": 116615,
+     "senales": 116402,
      "acierto_pct": 55.5,
-     "retorno_medio_pct": 1.64,
+     "retorno_medio_pct": 1.35,
      "retorno_mediano_pct": 1.03
     },
     "momentum_positivo": {
      "nombre": "Momentum 12-1 meses positivo",
      "tipo": "alcista",
-     "senales": 150257,
+     "senales": 149988,
      "acierto_pct": 55.3,
      "retorno_medio_pct": 1.0,
      "retorno_mediano_pct": 0.96
@@ -1041,130 +1041,130 @@
     "volumen_alto_al_alza": {
      "nombre": "Volumen relativo ≥ 1.5× en día de alza",
      "tipo": "alcista",
-     "senales": 11277,
-     "acierto_pct": 55.1,
-     "retorno_medio_pct": 0.9,
-     "retorno_mediano_pct": 1.01
+     "senales": 11362,
+     "acierto_pct": 55.3,
+     "retorno_medio_pct": 0.92,
+     "retorno_mediano_pct": 1.02
     },
     "mfi_sobreventa": {
      "nombre": "MFI(14) menor a 20",
      "tipo": "alcista",
-     "senales": 5368,
-     "acierto_pct": 56.8,
-     "retorno_medio_pct": 21.5,
-     "retorno_mediano_pct": 1.3
+     "senales": 5327,
+     "acierto_pct": 56.7,
+     "retorno_medio_pct": 6.28,
+     "retorno_mediano_pct": 1.29
     },
     "comprar_anterior": {
      "nombre": "«Comprar» sin confirmaciones (versión anterior)",
      "tipo": "alcista",
-     "senales": 20302,
-     "acierto_pct": 54.5,
-     "retorno_medio_pct": 0.74,
-     "retorno_mediano_pct": 0.77
+     "senales": 20290,
+     "acierto_pct": 54.6,
+     "retorno_medio_pct": 0.75,
+     "retorno_mediano_pct": 0.78
     },
     "comprar": {
      "nombre": "«Comprar» con confirmaciones (RSI, momentum, volumen, 200 días)",
      "tipo": "alcista",
-     "senales": 4821,
-     "acierto_pct": 55.7,
-     "retorno_medio_pct": 0.92,
-     "retorno_mediano_pct": 0.97
+     "senales": 4831,
+     "acierto_pct": 55.5,
+     "retorno_medio_pct": 0.9,
+     "retorno_mediano_pct": 0.94
     },
     "rebote": {
      "nombre": "«Rebote»: RSI < 30 con el precio arriba de su media de 200 días",
      "tipo": "alcista",
-     "senales": 767,
-     "acierto_pct": 54.8,
+     "senales": 769,
+     "acierto_pct": 54.6,
      "retorno_medio_pct": 0.74,
-     "retorno_mediano_pct": 0.85
+     "retorno_mediano_pct": 0.82
     },
     "tendencia_bajista": {
      "nombre": "Tendencia semanal bajista",
      "tipo": "bajista",
-     "senales": 67258,
+     "senales": 67101,
      "acierto_pct": 41.4,
-     "retorno_medio_pct": 4.99,
+     "retorno_medio_pct": 3.83,
      "retorno_mediano_pct": 1.82
     },
     "cerca_resistencia": {
      "nombre": "A menos de 1 ATR de la resistencia",
      "tipo": "bajista",
-     "senales": 58253,
-     "acierto_pct": 45.0,
+     "senales": 58078,
+     "acierto_pct": 45.1,
      "retorno_medio_pct": 0.86,
      "retorno_mediano_pct": 0.9
     },
     "doble_techo": {
      "nombre": "Doble techo confirmado",
      "tipo": "bajista",
-     "senales": 15921,
-     "acierto_pct": 40.8,
-     "retorno_medio_pct": 1.87,
-     "retorno_mediano_pct": 1.75
+     "senales": 15893,
+     "acierto_pct": 40.7,
+     "retorno_medio_pct": 1.89,
+     "retorno_mediano_pct": 1.77
     },
     "abajo_sma200": {
      "nombre": "Abajo de la media de 200 días",
      "tipo": "bajista",
-     "senales": 85589,
+     "senales": 85399,
      "acierto_pct": 42.4,
-     "retorno_medio_pct": 4.01,
+     "retorno_medio_pct": 3.11,
      "retorno_mediano_pct": 1.53
     },
     "rsi_sobrecompra": {
      "nombre": "RSI(14) mayor a 70",
      "tipo": "bajista",
-     "senales": 16304,
+     "senales": 16252,
      "acierto_pct": 46.3,
-     "retorno_medio_pct": 0.31,
-     "retorno_mediano_pct": 0.44
+     "retorno_medio_pct": 0.33,
+     "retorno_mediano_pct": 0.45
     },
     "macd_negativo": {
      "nombre": "Histograma MACD negativo",
      "tipo": "bajista",
-     "senales": 112576,
-     "acierto_pct": 43.8,
-     "retorno_medio_pct": 2.4,
-     "retorno_mediano_pct": 1.12
+     "senales": 112355,
+     "acierto_pct": 43.9,
+     "retorno_medio_pct": 2.0,
+     "retorno_mediano_pct": 1.11
     },
     "momentum_negativo": {
      "nombre": "Momentum 12-1 meses negativo",
      "tipo": "bajista",
-     "senales": 78781,
+     "senales": 78612,
      "acierto_pct": 43.4,
-     "retorno_medio_pct": 3.95,
+     "retorno_medio_pct": 2.97,
      "retorno_mediano_pct": 1.35
     },
     "volumen_alto_a_la_baja": {
      "nombre": "Volumen relativo ≥ 1.5× en día de baja",
      "tipo": "bajista",
-     "senales": 13174,
+     "senales": 13305,
      "acierto_pct": 41.2,
-     "retorno_medio_pct": 2.0,
-     "retorno_mediano_pct": 1.72
+     "retorno_medio_pct": 4.52,
+     "retorno_mediano_pct": 1.73
     },
     "mfi_sobrecompra": {
      "nombre": "MFI(14) mayor a 80",
      "tipo": "bajista",
-     "senales": 9066,
+     "senales": 9042,
      "acierto_pct": 44.8,
-     "retorno_medio_pct": 0.64,
+     "retorno_medio_pct": 0.65,
      "retorno_mediano_pct": 0.8
     },
     "precaucion_anterior": {
      "nombre": "«Precaución» sin confirmaciones (antes «vender»)",
      "tipo": "bajista",
-     "senales": 17465,
-     "acierto_pct": 41.1,
-     "retorno_medio_pct": 2.0,
-     "retorno_mediano_pct": 1.75
+     "senales": 17385,
+     "acierto_pct": 41.3,
+     "retorno_medio_pct": 1.98,
+     "retorno_mediano_pct": 1.73
     },
     "precaucion": {
      "nombre": "«Precaución» con confirmaciones (antes «vender»)",
      "tipo": "bajista",
-     "senales": 4143,
-     "acierto_pct": 40.9,
-     "retorno_medio_pct": 2.06,
-     "retorno_mediano_pct": 1.72
+     "senales": 4124,
+     "acierto_pct": 41.1,
+     "retorno_medio_pct": 2.03,
+     "retorno_mediano_pct": 1.69
     }
    }
   }
@@ -1407,15 +1407,15 @@
   "NAFTRACISHRS.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 55.7,
-    "retorno_medio_pct": 0.61,
-    "retorno_mediano_pct": 0.58
+    "acierto_pct": 56.8,
+    "retorno_medio_pct": 0.57,
+    "retorno_mediano_pct": 0.52
    },
    "comprar": {
-    "senales": 7,
-    "acierto_pct": 42.9,
-    "retorno_medio_pct": -1.86,
-    "retorno_mediano_pct": -1.05
+    "senales": 12,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": -0.76,
+    "retorno_mediano_pct": -0.42
    },
    "rebote": {
     "senales": 0,
@@ -1424,24 +1424,24 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 8,
-    "acierto_pct": 75.0,
-    "retorno_medio_pct": -2.71,
-    "retorno_mediano_pct": -2.4
+    "senales": 9,
+    "acierto_pct": 44.4,
+    "retorno_medio_pct": 0.71,
+    "retorno_mediano_pct": 0.56
    }
   },
   "FUNO11.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 55.5,
-    "retorno_medio_pct": 1.05,
+    "acierto_pct": 54.6,
+    "retorno_medio_pct": 1.37,
     "retorno_mediano_pct": 0.86
    },
    "comprar": {
-    "senales": 11,
-    "acierto_pct": 45.5,
-    "retorno_medio_pct": -3.62,
-    "retorno_mediano_pct": -2.74
+    "senales": 7,
+    "acierto_pct": 71.4,
+    "retorno_medio_pct": -0.93,
+    "retorno_mediano_pct": 4.72
    },
    "rebote": {
     "senales": 0,
@@ -1450,24 +1450,24 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 3,
-    "acierto_pct": 0.0,
-    "retorno_medio_pct": 3.2,
-    "retorno_mediano_pct": 3.73
+    "senales": 6,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 0.72,
+    "retorno_mediano_pct": -0.38
    }
   },
   "FIBRAPL14.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 61.3,
-    "retorno_medio_pct": 1.68,
-    "retorno_mediano_pct": 1.54
+    "acierto_pct": 59.7,
+    "retorno_medio_pct": 1.63,
+    "retorno_mediano_pct": 1.22
    },
    "comprar": {
-    "senales": 3,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": 6.25,
-    "retorno_mediano_pct": 5.67
+    "senales": 9,
+    "acierto_pct": 44.4,
+    "retorno_medio_pct": 1.02,
+    "retorno_mediano_pct": -0.92
    },
    "rebote": {
     "senales": 0,
@@ -1476,24 +1476,24 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 4,
+    "senales": 3,
     "acierto_pct": 0.0,
-    "retorno_medio_pct": 15.63,
-    "retorno_mediano_pct": 14.63
+    "retorno_medio_pct": 7.14,
+    "retorno_mediano_pct": 7.72
    }
   },
   "DANHOS13.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 57.3,
-    "retorno_medio_pct": 0.74,
-    "retorno_mediano_pct": 0.85
+    "acierto_pct": 58.2,
+    "retorno_medio_pct": 0.85,
+    "retorno_mediano_pct": 0.88
    },
    "comprar": {
-    "senales": 3,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": 1.38,
-    "retorno_mediano_pct": 0.85
+    "senales": 4,
+    "acierto_pct": 25.0,
+    "retorno_medio_pct": 5.3,
+    "retorno_mediano_pct": -1.41
    },
    "rebote": {
     "senales": 0,
@@ -1502,50 +1502,50 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 4,
-    "acierto_pct": 25.0,
-    "retorno_medio_pct": 4.17,
-    "retorno_mediano_pct": 3.76
+    "senales": 2,
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": 5.81,
+    "retorno_mediano_pct": 5.81
    }
   },
   "FMTY14.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 55.9,
-    "retorno_medio_pct": 0.85,
-    "retorno_mediano_pct": 0.37
+    "acierto_pct": 55.5,
+    "retorno_medio_pct": 0.96,
+    "retorno_mediano_pct": 0.34
    },
    "comprar": {
-    "senales": 2,
-    "acierto_pct": 0.0,
-    "retorno_medio_pct": -1.33,
-    "retorno_mediano_pct": -1.33
+    "senales": 3,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": -0.67,
+    "retorno_mediano_pct": -0.17
    },
    "rebote": {
     "senales": 1,
-    "acierto_pct": 0.0,
-    "retorno_medio_pct": -0.67,
-    "retorno_mediano_pct": -0.67
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": 5.62,
+    "retorno_mediano_pct": 5.62
    },
    "precaucion": {
-    "senales": 0,
-    "acierto_pct": null,
-    "retorno_medio_pct": null,
-    "retorno_mediano_pct": null
+    "senales": 1,
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": 7.78,
+    "retorno_mediano_pct": 7.78
    }
   },
   "FIBRAMQ12.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 61.3,
-    "retorno_medio_pct": 1.54,
-    "retorno_mediano_pct": 1.38
+    "acierto_pct": 61.5,
+    "retorno_medio_pct": 1.55,
+    "retorno_mediano_pct": 1.55
    },
    "comprar": {
-    "senales": 5,
-    "acierto_pct": 40.0,
-    "retorno_medio_pct": -1.08,
-    "retorno_mediano_pct": -2.98
+    "senales": 3,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": 1.17,
+    "retorno_mediano_pct": -1.19
    },
    "rebote": {
     "senales": 0,
@@ -1554,17 +1554,17 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 3,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": -1.01,
-    "retorno_mediano_pct": -3.53
+    "senales": 2,
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": 16.58,
+    "retorno_mediano_pct": 16.58
    }
   },
   "FNOVA17.MX": {
    "base": {
-    "senales": 360,
-    "acierto_pct": 45.8,
-    "retorno_medio_pct": 1.23,
+    "senales": 361,
+    "acierto_pct": 46.0,
+    "retorno_medio_pct": 1.39,
     "retorno_mediano_pct": 0.0
    },
    "comprar": {
@@ -1589,67 +1589,67 @@
   "FIHO12.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 44.7,
-    "retorno_medio_pct": 0.2,
-    "retorno_mediano_pct": -0.53
+    "acierto_pct": 47.9,
+    "retorno_medio_pct": 0.35,
+    "retorno_mediano_pct": -0.5
    },
    "comprar": {
     "senales": 1,
     "acierto_pct": 100.0,
-    "retorno_medio_pct": 8.4,
-    "retorno_mediano_pct": 8.4
+    "retorno_medio_pct": 1.0,
+    "retorno_mediano_pct": 1.0
    },
    "rebote": {
     "senales": 1,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": 17.32,
-    "retorno_mediano_pct": 17.32
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": -0.28,
+    "retorno_mediano_pct": -0.28
    },
    "precaucion": {
-    "senales": 5,
-    "acierto_pct": 60.0,
-    "retorno_medio_pct": -10.85,
-    "retorno_mediano_pct": -11.95
+    "senales": 2,
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": -2.24,
+    "retorno_mediano_pct": -2.24
    }
   },
   "FSHOP13.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 53.5,
-    "retorno_medio_pct": 0.73,
+    "acierto_pct": 51.7,
+    "retorno_medio_pct": 0.58,
     "retorno_mediano_pct": 0.32
    },
    "comprar": {
     "senales": 2,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": 2.61,
-    "retorno_mediano_pct": 2.61
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 3.4,
+    "retorno_mediano_pct": 3.4
    },
    "rebote": {
-    "senales": 0,
-    "acierto_pct": null,
-    "retorno_medio_pct": null,
-    "retorno_mediano_pct": null
+    "senales": 1,
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": -15.74,
+    "retorno_mediano_pct": -15.74
    },
    "precaucion": {
-    "senales": 5,
-    "acierto_pct": 40.0,
-    "retorno_medio_pct": -1.26,
-    "retorno_mediano_pct": 0.86
+    "senales": 1,
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": 5.84,
+    "retorno_mediano_pct": 5.84
    }
   },
   "FINN13.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 40.5,
-    "retorno_medio_pct": -0.2,
-    "retorno_mediano_pct": -1.02
+    "acierto_pct": 40.7,
+    "retorno_medio_pct": 0.01,
+    "retorno_mediano_pct": -0.86
    },
    "comprar": {
-    "senales": 4,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": 10.97,
-    "retorno_mediano_pct": 0.79
+    "senales": 1,
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": 41.36,
+    "retorno_mediano_pct": 41.36
    },
    "rebote": {
     "senales": 0,
@@ -1658,10 +1658,10 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 4,
-    "acierto_pct": 75.0,
-    "retorno_medio_pct": 1.12,
-    "retorno_mediano_pct": -5.35
+    "senales": 6,
+    "acierto_pct": 83.3,
+    "retorno_medio_pct": -3.88,
+    "retorno_mediano_pct": -4.4
    }
   },
   "STORAGE18.MX": {
@@ -1693,34 +1693,34 @@
   "BTC-USD": {
    "base": {
     "senales": 675,
-    "acierto_pct": 52.6,
-    "retorno_medio_pct": 3.27,
-    "retorno_mediano_pct": 0.95
+    "acierto_pct": 51.3,
+    "retorno_medio_pct": 3.13,
+    "retorno_mediano_pct": 0.78
    },
    "comprar": {
-    "senales": 14,
-    "acierto_pct": 35.7,
-    "retorno_medio_pct": 0.39,
-    "retorno_mediano_pct": -1.47
+    "senales": 10,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 4.85,
+    "retorno_mediano_pct": 0.28
    },
    "rebote": {
-    "senales": 2,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": 16.19,
-    "retorno_mediano_pct": 16.19
+    "senales": 1,
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": -5.18,
+    "retorno_mediano_pct": -5.18
    },
    "precaucion": {
-    "senales": 26,
-    "acierto_pct": 53.8,
-    "retorno_medio_pct": 2.75,
-    "retorno_mediano_pct": -1.57
+    "senales": 25,
+    "acierto_pct": 56.0,
+    "retorno_medio_pct": -0.89,
+    "retorno_mediano_pct": -1.95
    }
   },
   "ETH-USD": {
    "base": {
     "senales": 607,
     "acierto_pct": 48.8,
-    "retorno_medio_pct": 3.14,
+    "retorno_medio_pct": 3.15,
     "retorno_mediano_pct": -0.35
    },
    "comprar": {
@@ -1868,7 +1868,7 @@
    "precaucion": {
     "senales": 19,
     "acierto_pct": 52.6,
-    "retorno_medio_pct": 2.06,
+    "retorno_medio_pct": 2.2,
     "retorno_mediano_pct": -0.94
    }
   },
@@ -1926,10 +1926,10 @@
   },
   "AVAX-USD": {
    "base": {
-    "senales": 397,
-    "acierto_pct": 44.6,
-    "retorno_medio_pct": 3.28,
-    "retorno_mediano_pct": -2.13
+    "senales": 398,
+    "acierto_pct": 44.5,
+    "retorno_medio_pct": 3.2,
+    "retorno_mediano_pct": -2.14
    },
    "comprar": {
     "senales": 2,
@@ -2114,10 +2114,10 @@
     "retorno_mediano_pct": 1.43
    },
    "comprar": {
-    "senales": 12,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": 3.35,
-    "retorno_mediano_pct": 1.98
+    "senales": 14,
+    "acierto_pct": 71.4,
+    "retorno_medio_pct": 5.11,
+    "retorno_mediano_pct": 2.5
    },
    "rebote": {
     "senales": 2,
@@ -2438,10 +2438,10 @@
     "retorno_mediano_pct": -4.28
    },
    "precaucion": {
-    "senales": 10,
-    "acierto_pct": 30.0,
-    "retorno_medio_pct": 8.95,
-    "retorno_mediano_pct": 6.92
+    "senales": 9,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": 9.11,
+    "retorno_mediano_pct": 6.34
    }
   },
   "AMAT": {
@@ -2478,10 +2478,10 @@
     "retorno_mediano_pct": 1.4
    },
    "comprar": {
-    "senales": 15,
-    "acierto_pct": 60.0,
-    "retorno_medio_pct": 0.48,
-    "retorno_mediano_pct": 2.41
+    "senales": 14,
+    "acierto_pct": 57.1,
+    "retorno_medio_pct": 0.28,
+    "retorno_mediano_pct": 2.31
    },
    "rebote": {
     "senales": 1,
@@ -2556,10 +2556,10 @@
     "retorno_mediano_pct": 1.2
    },
    "comprar": {
-    "senales": 14,
-    "acierto_pct": 71.4,
-    "retorno_medio_pct": 2.34,
-    "retorno_mediano_pct": 2.76
+    "senales": 16,
+    "acierto_pct": 62.5,
+    "retorno_medio_pct": 1.2,
+    "retorno_mediano_pct": 1.96
    },
    "rebote": {
     "senales": 3,
@@ -3192,10 +3192,10 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 13,
-    "acierto_pct": 53.8,
-    "retorno_medio_pct": 0.9,
-    "retorno_mediano_pct": -1.47
+    "senales": 12,
+    "acierto_pct": 58.3,
+    "retorno_medio_pct": 0.39,
+    "retorno_mediano_pct": -3.57
    }
   },
   "MBGYY": {
@@ -3513,8 +3513,8 @@
   "AERO.MX": {
    "base": {
     "senales": 446,
-    "acierto_pct": 17.9,
-    "retorno_medio_pct": 414.24,
+    "acierto_pct": 17.7,
+    "retorno_medio_pct": 241.01,
     "retorno_mediano_pct": 0.0
    },
    "comprar": {
@@ -3524,42 +3524,42 @@
     "retorno_mediano_pct": null
    },
    "rebote": {
-    "senales": 4,
-    "acierto_pct": 25.0,
-    "retorno_medio_pct": -6.62,
-    "retorno_mediano_pct": -6.55
+    "senales": 3,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": -7.03,
+    "retorno_mediano_pct": -6.26
    },
    "precaucion": {
-    "senales": 9,
-    "acierto_pct": 55.6,
-    "retorno_medio_pct": -5.17,
-    "retorno_mediano_pct": -2.27
+    "senales": 6,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": 2.0,
+    "retorno_mediano_pct": 4.27
    }
   },
   "AC.TO": {
    "base": {
     "senales": 446,
-    "acierto_pct": 51.3,
-    "retorno_medio_pct": 1.03,
-    "retorno_mediano_pct": 0.48
+    "acierto_pct": 49.6,
+    "retorno_medio_pct": 0.75,
+    "retorno_mediano_pct": -0.12
    },
    "comprar": {
-    "senales": 3,
-    "acierto_pct": 33.3,
-    "retorno_medio_pct": -5.1,
-    "retorno_mediano_pct": -5.72
+    "senales": 6,
+    "acierto_pct": 16.7,
+    "retorno_medio_pct": -4.49,
+    "retorno_mediano_pct": -4.02
    },
    "rebote": {
     "senales": 3,
-    "acierto_pct": 0.0,
-    "retorno_medio_pct": -14.45,
-    "retorno_mediano_pct": -15.49
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": -8.7,
+    "retorno_mediano_pct": -13.03
    },
    "precaucion": {
-    "senales": 16,
-    "acierto_pct": 12.5,
-    "retorno_medio_pct": 11.43,
-    "retorno_mediano_pct": 9.17
+    "senales": 11,
+    "acierto_pct": 45.5,
+    "retorno_medio_pct": -6.5,
+    "retorno_mediano_pct": 6.34
    }
   },
   "BA": {
@@ -3804,10 +3804,10 @@
     "retorno_mediano_pct": 2.15
    },
    "comprar": {
-    "senales": 12,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": -1.71,
-    "retorno_mediano_pct": 2.28
+    "senales": 13,
+    "acierto_pct": 61.5,
+    "retorno_medio_pct": -2.06,
+    "retorno_mediano_pct": 1.98
    },
    "rebote": {
     "senales": 2,
@@ -4009,7 +4009,7 @@
     "senales": 447,
     "acierto_pct": 57.0,
     "retorno_medio_pct": 1.23,
-    "retorno_mediano_pct": 1.1
+    "retorno_mediano_pct": 1.09
    },
    "comprar": {
     "senales": 8,
@@ -4376,10 +4376,10 @@
     "retorno_mediano_pct": 1.05
    },
    "comprar": {
-    "senales": 11,
-    "acierto_pct": 36.4,
-    "retorno_medio_pct": -1.39,
-    "retorno_mediano_pct": -0.52
+    "senales": 12,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": -1.84,
+    "retorno_mediano_pct": -1.63
    },
    "rebote": {
     "senales": 1,
@@ -4552,10 +4552,10 @@
   },
   "BNTX": {
    "base": {
-    "senales": 303,
-    "acierto_pct": 48.2,
-    "retorno_medio_pct": 1.32,
-    "retorno_mediano_pct": -0.72
+    "senales": 304,
+    "acierto_pct": 48.4,
+    "retorno_medio_pct": 1.36,
+    "retorno_mediano_pct": -0.6
    },
    "comprar": {
     "senales": 4,
@@ -4714,10 +4714,10 @@
     "retorno_mediano_pct": 0.65
    },
    "comprar": {
-    "senales": 11,
-    "acierto_pct": 54.5,
-    "retorno_medio_pct": 1.36,
-    "retorno_mediano_pct": 0.87
+    "senales": 12,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 0.3,
+    "retorno_mediano_pct": 0.26
    },
    "rebote": {
     "senales": 0,
@@ -4804,10 +4804,10 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 7,
-    "acierto_pct": 28.6,
-    "retorno_medio_pct": 3.19,
-    "retorno_mediano_pct": 3.03
+    "senales": 8,
+    "acierto_pct": 25.0,
+    "retorno_medio_pct": 2.91,
+    "retorno_mediano_pct": 2.61
    }
   },
   "TSN": {
@@ -4830,10 +4830,10 @@
     "retorno_mediano_pct": -0.22
    },
    "precaucion": {
-    "senales": 8,
-    "acierto_pct": 25.0,
-    "retorno_medio_pct": -0.27,
-    "retorno_mediano_pct": 4.91
+    "senales": 9,
+    "acierto_pct": 22.2,
+    "retorno_medio_pct": 0.28,
+    "retorno_mediano_pct": 4.7
    }
   },
   "CAG": {
@@ -4891,15 +4891,15 @@
   "GRUMAB.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 49.2,
-    "retorno_medio_pct": 0.53,
-    "retorno_mediano_pct": -0.09
+    "acierto_pct": 48.3,
+    "retorno_medio_pct": 0.4,
+    "retorno_mediano_pct": -0.15
    },
    "comprar": {
-    "senales": 7,
-    "acierto_pct": 57.1,
-    "retorno_medio_pct": -0.09,
-    "retorno_mediano_pct": 0.78
+    "senales": 4,
+    "acierto_pct": 75.0,
+    "retorno_medio_pct": 2.94,
+    "retorno_mediano_pct": 2.98
    },
    "rebote": {
     "senales": 0,
@@ -4910,34 +4910,34 @@
    "precaucion": {
     "senales": 5,
     "acierto_pct": 40.0,
-    "retorno_medio_pct": 1.5,
-    "retorno_mediano_pct": 0.91
+    "retorno_medio_pct": 3.25,
+    "retorno_mediano_pct": 4.05
    }
   },
   "BIMBOA.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 51.2,
-    "retorno_medio_pct": 0.82,
-    "retorno_mediano_pct": 0.17
+    "acierto_pct": 51.7,
+    "retorno_medio_pct": 0.79,
+    "retorno_mediano_pct": 0.28
    },
    "comprar": {
-    "senales": 4,
-    "acierto_pct": 75.0,
-    "retorno_medio_pct": 2.36,
-    "retorno_mediano_pct": 3.86
+    "senales": 6,
+    "acierto_pct": 66.7,
+    "retorno_medio_pct": 0.46,
+    "retorno_mediano_pct": 2.94
    },
    "rebote": {
-    "senales": 0,
-    "acierto_pct": null,
-    "retorno_medio_pct": null,
-    "retorno_mediano_pct": null
+    "senales": 1,
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": 6.87,
+    "retorno_mediano_pct": 6.87
    },
    "precaucion": {
     "senales": 5,
-    "acierto_pct": 80.0,
-    "retorno_medio_pct": -2.5,
-    "retorno_mediano_pct": -3.68
+    "acierto_pct": 40.0,
+    "retorno_medio_pct": 4.82,
+    "retorno_mediano_pct": 3.18
    }
   },
   "KO": {
@@ -4960,10 +4960,10 @@
     "retorno_mediano_pct": -1.55
    },
    "precaucion": {
-    "senales": 4,
-    "acierto_pct": 25.0,
-    "retorno_medio_pct": 1.5,
-    "retorno_mediano_pct": 2.42
+    "senales": 3,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": 1.08,
+    "retorno_mediano_pct": 2.05
    }
   },
   "PEP": {
@@ -5437,27 +5437,27 @@
   "ALSEA.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 51.7,
-    "retorno_medio_pct": 0.74,
-    "retorno_mediano_pct": 0.32
+    "acierto_pct": 52.6,
+    "retorno_medio_pct": 0.62,
+    "retorno_mediano_pct": 0.36
    },
    "comprar": {
-    "senales": 7,
-    "acierto_pct": 85.7,
-    "retorno_medio_pct": 7.78,
-    "retorno_mediano_pct": 7.17
+    "senales": 6,
+    "acierto_pct": 66.7,
+    "retorno_medio_pct": 3.05,
+    "retorno_mediano_pct": 4.8
    },
    "rebote": {
-    "senales": 3,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": 1.95,
-    "retorno_mediano_pct": 4.19
+    "senales": 2,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": -2.96,
+    "retorno_mediano_pct": -2.96
    },
    "precaucion": {
-    "senales": 7,
-    "acierto_pct": 28.6,
-    "retorno_medio_pct": 4.62,
-    "retorno_mediano_pct": 8.61
+    "senales": 6,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": -0.75,
+    "retorno_mediano_pct": 0.15
    }
   },
   "PG": {
@@ -5532,10 +5532,10 @@
     "retorno_mediano_pct": -3.76
    },
    "precaucion": {
-    "senales": 12,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": 0.29,
-    "retorno_mediano_pct": 0.24
+    "senales": 13,
+    "acierto_pct": 53.8,
+    "retorno_medio_pct": 0.16,
+    "retorno_mediano_pct": -0.07
    }
   },
   "KMB": {
@@ -5610,10 +5610,10 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 14,
-    "acierto_pct": 71.4,
-    "retorno_medio_pct": -1.43,
-    "retorno_mediano_pct": -2.1
+    "senales": 13,
+    "acierto_pct": 69.2,
+    "retorno_medio_pct": -1.19,
+    "retorno_mediano_pct": -1.7
    }
   },
   "EL": {
@@ -5645,27 +5645,27 @@
   "KIMBERA.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 57.0,
-    "retorno_medio_pct": 0.74,
-    "retorno_mediano_pct": 0.84
+    "acierto_pct": 56.6,
+    "retorno_medio_pct": 0.78,
+    "retorno_mediano_pct": 0.86
    },
    "comprar": {
-    "senales": 0,
-    "acierto_pct": null,
-    "retorno_medio_pct": null,
-    "retorno_mediano_pct": null
+    "senales": 4,
+    "acierto_pct": 75.0,
+    "retorno_medio_pct": -0.42,
+    "retorno_mediano_pct": 0.03
    },
    "rebote": {
     "senales": 1,
     "acierto_pct": 100.0,
-    "retorno_medio_pct": 8.96,
-    "retorno_mediano_pct": 8.96
+    "retorno_medio_pct": 7.44,
+    "retorno_mediano_pct": 7.44
    },
    "precaucion": {
-    "senales": 7,
-    "acierto_pct": 28.6,
-    "retorno_medio_pct": 0.31,
-    "retorno_mediano_pct": 2.24
+    "senales": 6,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": 3.86,
+    "retorno_mediano_pct": 3.32
    }
   },
   "COTY": {
@@ -5879,15 +5879,15 @@
   "WALMEX.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 52.1,
-    "retorno_medio_pct": 0.49,
-    "retorno_mediano_pct": 0.26
+    "acierto_pct": 49.4,
+    "retorno_medio_pct": 0.37,
+    "retorno_mediano_pct": -0.08
    },
    "comprar": {
-    "senales": 5,
-    "acierto_pct": 80.0,
-    "retorno_medio_pct": 2.76,
-    "retorno_mediano_pct": 1.88
+    "senales": 4,
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": 2.25,
+    "retorno_mediano_pct": 1.93
    },
    "rebote": {
     "senales": 0,
@@ -5897,61 +5897,61 @@
    },
    "precaucion": {
     "senales": 11,
-    "acierto_pct": 63.6,
-    "retorno_medio_pct": -2.59,
-    "retorno_mediano_pct": -1.72
+    "acierto_pct": 72.7,
+    "retorno_medio_pct": -0.65,
+    "retorno_mediano_pct": -0.7
    }
   },
   "CHDRAUIB.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 53.0,
-    "retorno_medio_pct": 1.51,
-    "retorno_mediano_pct": 0.51
+    "acierto_pct": 52.3,
+    "retorno_medio_pct": 1.34,
+    "retorno_mediano_pct": 0.27
    },
    "comprar": {
-    "senales": 4,
-    "acierto_pct": 75.0,
-    "retorno_medio_pct": 3.4,
-    "retorno_mediano_pct": 2.21
+    "senales": 8,
+    "acierto_pct": 62.5,
+    "retorno_medio_pct": 3.54,
+    "retorno_mediano_pct": 0.79
    },
    "rebote": {
-    "senales": 4,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": 0.31,
-    "retorno_mediano_pct": 0.9
+    "senales": 3,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": -0.65,
+    "retorno_mediano_pct": -2.41
    },
    "precaucion": {
-    "senales": 5,
-    "acierto_pct": 80.0,
-    "retorno_medio_pct": -4.01,
-    "retorno_mediano_pct": -3.11
+    "senales": 11,
+    "acierto_pct": 45.5,
+    "retorno_medio_pct": 0.66,
+    "retorno_mediano_pct": 0.2
    }
   },
   "LIVEPOLC-1.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 49.7,
-    "retorno_medio_pct": 0.27,
-    "retorno_mediano_pct": -0.04
+    "acierto_pct": 51.7,
+    "retorno_medio_pct": 0.2,
+    "retorno_mediano_pct": 0.17
    },
    "comprar": {
     "senales": 1,
-    "acierto_pct": 0.0,
-    "retorno_medio_pct": -1.44,
-    "retorno_mediano_pct": -1.44
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": 4.03,
+    "retorno_mediano_pct": 4.03
    },
    "rebote": {
-    "senales": 1,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": 10.95,
-    "retorno_mediano_pct": 10.95
+    "senales": 0,
+    "acierto_pct": null,
+    "retorno_medio_pct": null,
+    "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 7,
-    "acierto_pct": 57.1,
-    "retorno_medio_pct": 2.94,
-    "retorno_mediano_pct": -2.36
+    "senales": 6,
+    "acierto_pct": 66.7,
+    "retorno_medio_pct": -0.76,
+    "retorno_mediano_pct": -2.39
    }
   },
   "JPM": {
@@ -6092,10 +6092,10 @@
     "retorno_mediano_pct": 1.64
    },
    "comprar": {
-    "senales": 8,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": 1.15,
-    "retorno_mediano_pct": 1.65
+    "senales": 7,
+    "acierto_pct": 57.1,
+    "retorno_medio_pct": 1.73,
+    "retorno_mediano_pct": 6.2
    },
    "rebote": {
     "senales": 3,
@@ -6130,9 +6130,9 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 10,
-    "acierto_pct": 60.0,
-    "retorno_medio_pct": 1.13,
+    "senales": 12,
+    "acierto_pct": 58.3,
+    "retorno_medio_pct": 0.87,
     "retorno_mediano_pct": -2.65
    }
   },
@@ -6144,10 +6144,10 @@
     "retorno_mediano_pct": 1.61
    },
    "comprar": {
-    "senales": 14,
-    "acierto_pct": 57.1,
-    "retorno_medio_pct": 0.53,
-    "retorno_mediano_pct": 1.41
+    "senales": 15,
+    "acierto_pct": 53.3,
+    "retorno_medio_pct": 0.25,
+    "retorno_mediano_pct": 1.16
    },
    "rebote": {
     "senales": 1,
@@ -6165,15 +6165,15 @@
   "GFNORTEO.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 55.7,
-    "retorno_medio_pct": 1.54,
-    "retorno_mediano_pct": 1.25
+    "acierto_pct": 56.2,
+    "retorno_medio_pct": 1.45,
+    "retorno_mediano_pct": 1.06
    },
    "comprar": {
     "senales": 14,
     "acierto_pct": 42.9,
-    "retorno_medio_pct": -1.88,
-    "retorno_mediano_pct": -3.43
+    "retorno_medio_pct": -0.86,
+    "retorno_mediano_pct": -2.49
    },
    "rebote": {
     "senales": 0,
@@ -6182,18 +6182,18 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 5,
-    "acierto_pct": 20.0,
-    "retorno_medio_pct": 9.29,
-    "retorno_mediano_pct": 9.42
+    "senales": 4,
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": 9.07,
+    "retorno_mediano_pct": 10.19
    }
   },
   "BBAJIOO.MX": {
    "base": {
-    "senales": 421,
-    "acierto_pct": 56.1,
+    "senales": 422,
+    "acierto_pct": 56.2,
     "retorno_medio_pct": 1.64,
-    "retorno_mediano_pct": 1.18
+    "retorno_mediano_pct": 1.13
    },
    "comprar": {
     "senales": 9,
@@ -6208,24 +6208,24 @@
     "retorno_mediano_pct": 1.14
    },
    "precaucion": {
-    "senales": 7,
-    "acierto_pct": 57.1,
-    "retorno_medio_pct": -0.31,
-    "retorno_mediano_pct": -1.12
+    "senales": 6,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": -0.17,
+    "retorno_mediano_pct": 1.75
    }
   },
   "GENTERA.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 56.4,
-    "retorno_medio_pct": 1.79,
-    "retorno_mediano_pct": 1.31
+    "acierto_pct": 54.1,
+    "retorno_medio_pct": 1.7,
+    "retorno_mediano_pct": 1.54
    },
    "comprar": {
-    "senales": 13,
-    "acierto_pct": 69.2,
-    "retorno_medio_pct": 1.27,
-    "retorno_mediano_pct": 3.43
+    "senales": 9,
+    "acierto_pct": 66.7,
+    "retorno_medio_pct": 0.36,
+    "retorno_mediano_pct": 4.09
    },
    "rebote": {
     "senales": 0,
@@ -6234,10 +6234,10 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 10,
-    "acierto_pct": 60.0,
-    "retorno_medio_pct": 1.64,
-    "retorno_mediano_pct": -1.07
+    "senales": 9,
+    "acierto_pct": 44.4,
+    "retorno_medio_pct": 0.14,
+    "retorno_mediano_pct": 0.1
    }
   },
   "BRK-B": {
@@ -6450,10 +6450,10 @@
   },
   "SOFI": {
    "base": {
-    "senales": 241,
-    "acierto_pct": 50.2,
-    "retorno_medio_pct": 2.32,
-    "retorno_mediano_pct": 0.19
+    "senales": 242,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 2.23,
+    "retorno_mediano_pct": 0.03
    },
    "comprar": {
     "senales": 0,
@@ -6476,10 +6476,10 @@
   },
   "NU": {
    "base": {
-    "senales": 194,
-    "acierto_pct": 61.9,
-    "retorno_medio_pct": 3.04,
-    "retorno_mediano_pct": 2.62
+    "senales": 195,
+    "acierto_pct": 62.1,
+    "retorno_medio_pct": 3.03,
+    "retorno_mediano_pct": 2.53
    },
    "comprar": {
     "senales": 2,
@@ -6659,27 +6659,27 @@
   "AMXB.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 56.2,
-    "retorno_medio_pct": 0.94,
-    "retorno_mediano_pct": 1.1
+    "acierto_pct": 51.9,
+    "retorno_medio_pct": 0.72,
+    "retorno_mediano_pct": 0.62
    },
    "comprar": {
     "senales": 5,
     "acierto_pct": 40.0,
-    "retorno_medio_pct": -0.2,
-    "retorno_mediano_pct": -0.39
+    "retorno_medio_pct": -0.13,
+    "retorno_mediano_pct": -0.68
    },
    "rebote": {
     "senales": 6,
     "acierto_pct": 50.0,
-    "retorno_medio_pct": -1.66,
-    "retorno_mediano_pct": 0.42
+    "retorno_medio_pct": -1.5,
+    "retorno_mediano_pct": -0.92
    },
    "precaucion": {
-    "senales": 6,
-    "acierto_pct": 0.0,
-    "retorno_medio_pct": 4.52,
-    "retorno_mediano_pct": 3.14
+    "senales": 3,
+    "acierto_pct": 66.7,
+    "retorno_medio_pct": 0.88,
+    "retorno_mediano_pct": -0.81
    }
   },
   "VOD": {
@@ -6788,10 +6788,10 @@
   },
   "SPOT": {
    "base": {
-    "senales": 380,
-    "acierto_pct": 57.6,
+    "senales": 381,
+    "acierto_pct": 57.7,
     "retorno_medio_pct": 2.63,
-    "retorno_mediano_pct": 2.33
+    "retorno_mediano_pct": 2.32
    },
    "comprar": {
     "senales": 4,
@@ -6814,10 +6814,10 @@
   },
   "RBLX": {
    "base": {
-    "senales": 232,
-    "acierto_pct": 55.2,
-    "retorno_medio_pct": 1.86,
-    "retorno_mediano_pct": 1.98
+    "senales": 233,
+    "acierto_pct": 55.4,
+    "retorno_medio_pct": 1.96,
+    "retorno_mediano_pct": 2.0
    },
    "comprar": {
     "senales": 5,
@@ -6970,10 +6970,10 @@
   },
   "PDD": {
    "base": {
-    "senales": 364,
-    "acierto_pct": 49.5,
+    "senales": 365,
+    "acierto_pct": 49.6,
     "retorno_medio_pct": 3.06,
-    "retorno_mediano_pct": -0.28
+    "retorno_mediano_pct": -0.23
    },
    "comprar": {
     "senales": 7,
@@ -6996,10 +6996,10 @@
   },
   "SE": {
    "base": {
-    "senales": 402,
-    "acierto_pct": 59.0,
-    "retorno_medio_pct": 3.73,
-    "retorno_mediano_pct": 2.9
+    "senales": 403,
+    "acierto_pct": 58.8,
+    "retorno_medio_pct": 3.7,
+    "retorno_mediano_pct": 2.88
    },
    "comprar": {
     "senales": 7,
@@ -7126,10 +7126,10 @@
   },
   "CPNG": {
    "base": {
-    "senales": 232,
-    "acierto_pct": 48.7,
-    "retorno_medio_pct": 0.39,
-    "retorno_mediano_pct": -0.75
+    "senales": 233,
+    "acierto_pct": 48.5,
+    "retorno_medio_pct": 0.37,
+    "retorno_mediano_pct": -0.78
    },
    "comprar": {
     "senales": 1,
@@ -7152,10 +7152,10 @@
   },
   "ABNB": {
    "base": {
-    "senales": 244,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": 0.96,
-    "retorno_mediano_pct": -0.09
+    "senales": 245,
+    "acierto_pct": 50.2,
+    "retorno_medio_pct": 1.0,
+    "retorno_mediano_pct": 0.03
    },
    "comprar": {
     "senales": 2,
@@ -7314,10 +7314,10 @@
     "retorno_mediano_pct": 2.21
    },
    "comprar": {
-    "senales": 17,
-    "acierto_pct": 35.3,
-    "retorno_medio_pct": -0.76,
-    "retorno_mediano_pct": -2.43
+    "senales": 16,
+    "acierto_pct": 37.5,
+    "retorno_medio_pct": -0.64,
+    "retorno_mediano_pct": -2.2
    },
    "rebote": {
     "senales": 2,
@@ -7439,27 +7439,27 @@
   "CEMEXCPO.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 53.7,
-    "retorno_medio_pct": 0.91,
-    "retorno_mediano_pct": 0.8
+    "acierto_pct": 50.1,
+    "retorno_medio_pct": 0.79,
+    "retorno_mediano_pct": 0.01
    },
    "comprar": {
-    "senales": 6,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": 5.3,
-    "retorno_mediano_pct": 5.12
+    "senales": 7,
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": 9.02,
+    "retorno_mediano_pct": 9.92
    },
    "rebote": {
-    "senales": 1,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": 12.29,
-    "retorno_mediano_pct": 12.29
+    "senales": 3,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": 5.59,
+    "retorno_mediano_pct": -0.9
    },
    "precaucion": {
-    "senales": 13,
-    "acierto_pct": 53.8,
-    "retorno_medio_pct": -2.74,
-    "retorno_mediano_pct": -0.84
+    "senales": 11,
+    "acierto_pct": 63.6,
+    "retorno_medio_pct": -0.38,
+    "retorno_mediano_pct": -2.07
    }
   },
   "MLM": {
@@ -7560,10 +7560,10 @@
     "retorno_mediano_pct": 0.07
    },
    "precaucion": {
-    "senales": 5,
-    "acierto_pct": 60.0,
-    "retorno_medio_pct": 1.45,
-    "retorno_mediano_pct": -3.39
+    "senales": 6,
+    "acierto_pct": 66.7,
+    "retorno_medio_pct": -0.05,
+    "retorno_mediano_pct": -5.47
    }
   },
   "LEN": {
@@ -7595,53 +7595,53 @@
   "ORBIA.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 46.8,
-    "retorno_medio_pct": -0.13,
-    "retorno_mediano_pct": -0.97
+    "acierto_pct": 45.2,
+    "retorno_medio_pct": -0.19,
+    "retorno_mediano_pct": -1.11
    },
    "comprar": {
-    "senales": 4,
-    "acierto_pct": 25.0,
-    "retorno_medio_pct": -6.42,
-    "retorno_mediano_pct": -10.58
+    "senales": 5,
+    "acierto_pct": 20.0,
+    "retorno_medio_pct": -9.89,
+    "retorno_mediano_pct": -14.11
    },
    "rebote": {
-    "senales": 1,
-    "acierto_pct": 0.0,
-    "retorno_medio_pct": -3.57,
-    "retorno_mediano_pct": -3.57
+    "senales": 0,
+    "acierto_pct": null,
+    "retorno_medio_pct": null,
+    "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 8,
-    "acierto_pct": 62.5,
-    "retorno_medio_pct": -0.11,
-    "retorno_mediano_pct": -2.58
+    "senales": 9,
+    "acierto_pct": 44.4,
+    "retorno_medio_pct": 1.62,
+    "retorno_mediano_pct": 5.92
    }
   },
   "GCARSOA1.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 52.6,
-    "retorno_medio_pct": 1.47,
-    "retorno_mediano_pct": 0.72
+    "acierto_pct": 53.9,
+    "retorno_medio_pct": 1.4,
+    "retorno_mediano_pct": 0.68
    },
    "comprar": {
-    "senales": 4,
-    "acierto_pct": 25.0,
-    "retorno_medio_pct": -2.94,
-    "retorno_mediano_pct": -3.09
+    "senales": 13,
+    "acierto_pct": 30.8,
+    "retorno_medio_pct": -5.05,
+    "retorno_mediano_pct": -3.67
    },
    "rebote": {
     "senales": 1,
     "acierto_pct": 100.0,
-    "retorno_medio_pct": 1.84,
-    "retorno_mediano_pct": 1.84
+    "retorno_medio_pct": 6.98,
+    "retorno_mediano_pct": 6.98
    },
    "precaucion": {
-    "senales": 9,
-    "acierto_pct": 22.2,
-    "retorno_medio_pct": 1.75,
-    "retorno_mediano_pct": 4.52
+    "senales": 6,
+    "acierto_pct": 83.3,
+    "retorno_medio_pct": -5.18,
+    "retorno_mediano_pct": -6.77
    }
   },
   "MAS": {
@@ -7699,21 +7699,21 @@
   "VINTE.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 45.9,
-    "retorno_medio_pct": 0.59,
+    "acierto_pct": 47.9,
+    "retorno_medio_pct": 0.55,
     "retorno_mediano_pct": 0.0
    },
    "comprar": {
-    "senales": 4,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": -0.97,
-    "retorno_mediano_pct": 0.1
+    "senales": 6,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": -1.5,
+    "retorno_mediano_pct": -2.6
    },
    "rebote": {
-    "senales": 23,
-    "acierto_pct": 47.8,
-    "retorno_medio_pct": 1.21,
-    "retorno_mediano_pct": 0.0
+    "senales": 24,
+    "acierto_pct": 45.8,
+    "retorno_medio_pct": 0.98,
+    "retorno_mediano_pct": -0.02
    },
    "precaucion": {
     "senales": 0,
@@ -7725,27 +7725,27 @@
   "CADUA.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 39.8,
-    "retorno_medio_pct": 0.1,
-    "retorno_mediano_pct": -0.42
+    "acierto_pct": 38.0,
+    "retorno_medio_pct": -0.18,
+    "retorno_mediano_pct": -0.64
    },
    "comprar": {
     "senales": 1,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": 5.26,
-    "retorno_mediano_pct": 5.26
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": -1.88,
+    "retorno_mediano_pct": -1.88
    },
    "rebote": {
-    "senales": 4,
-    "acierto_pct": 0.0,
-    "retorno_medio_pct": -4.12,
-    "retorno_mediano_pct": -2.76
+    "senales": 6,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 0.12,
+    "retorno_mediano_pct": -1.23
    },
    "precaucion": {
-    "senales": 4,
-    "acierto_pct": 75.0,
-    "retorno_medio_pct": 2.68,
-    "retorno_mediano_pct": -4.58
+    "senales": 6,
+    "acierto_pct": 83.3,
+    "retorno_medio_pct": -3.65,
+    "retorno_mediano_pct": -3.64
    }
   },
   "NEM": {
@@ -7782,10 +7782,10 @@
     "retorno_mediano_pct": 0.45
    },
    "comprar": {
-    "senales": 10,
-    "acierto_pct": 40.0,
-    "retorno_medio_pct": 3.43,
-    "retorno_mediano_pct": -1.57
+    "senales": 11,
+    "acierto_pct": 45.5,
+    "retorno_medio_pct": 3.87,
+    "retorno_mediano_pct": -0.89
    },
    "rebote": {
     "senales": 2,
@@ -7820,10 +7820,10 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 13,
-    "acierto_pct": 38.5,
-    "retorno_medio_pct": 4.43,
-    "retorno_mediano_pct": 6.93
+    "senales": 14,
+    "acierto_pct": 42.9,
+    "retorno_medio_pct": 3.51,
+    "retorno_mediano_pct": 6.13
    }
   },
   "SCCO": {
@@ -7959,27 +7959,27 @@
   "GMEXICOB.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 57.9,
-    "retorno_medio_pct": 1.85,
-    "retorno_mediano_pct": 1.71
+    "acierto_pct": 58.8,
+    "retorno_medio_pct": 1.89,
+    "retorno_mediano_pct": 1.82
    },
    "comprar": {
-    "senales": 9,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": 2.22,
-    "retorno_mediano_pct": 0.55
+    "senales": 8,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 2.06,
+    "retorno_mediano_pct": 2.95
    },
    "rebote": {
-    "senales": 1,
+    "senales": 2,
     "acierto_pct": 100.0,
-    "retorno_medio_pct": 7.8,
-    "retorno_mediano_pct": 7.8
+    "retorno_medio_pct": 7.26,
+    "retorno_mediano_pct": 7.26
    },
    "precaucion": {
-    "senales": 5,
-    "acierto_pct": 0.0,
-    "retorno_medio_pct": 5.07,
-    "retorno_mediano_pct": 4.59
+    "senales": 7,
+    "acierto_pct": 28.6,
+    "retorno_medio_pct": 8.88,
+    "retorno_mediano_pct": 12.58
    }
   },
   "WPM": {
@@ -8184,10 +8184,10 @@
     "retorno_mediano_pct": 3.73
    },
    "precaucion": {
-    "senales": 5,
-    "acierto_pct": 20.0,
-    "retorno_medio_pct": 1.94,
-    "retorno_mediano_pct": 2.53
+    "senales": 6,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": 1.3,
+    "retorno_mediano_pct": 1.86
    }
   },
   "CCI": {
@@ -8288,10 +8288,10 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 8,
-    "acierto_pct": 37.5,
-    "retorno_medio_pct": 4.55,
-    "retorno_mediano_pct": 5.78
+    "senales": 6,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 1.97,
+    "retorno_mediano_pct": 1.33
    }
   },
   "BBY": {
@@ -8355,9 +8355,9 @@
    },
    "comprar": {
     "senales": 4,
-    "acierto_pct": 25.0,
-    "retorno_medio_pct": 0.08,
-    "retorno_mediano_pct": -0.52
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 0.42,
+    "retorno_mediano_pct": 0.17
    },
    "rebote": {
     "senales": 3,
@@ -8470,10 +8470,10 @@
     "retorno_mediano_pct": 3.88
    },
    "precaucion": {
-    "senales": 7,
-    "acierto_pct": 71.4,
-    "retorno_medio_pct": -6.2,
-    "retorno_mediano_pct": -3.09
+    "senales": 8,
+    "acierto_pct": 75.0,
+    "retorno_medio_pct": -6.86,
+    "retorno_mediano_pct": -4.89
    }
   },
   "BMY": {
@@ -8692,10 +8692,10 @@
     "retorno_mediano_pct": 0.88
    },
    "comprar": {
-    "senales": 10,
-    "acierto_pct": 40.0,
-    "retorno_medio_pct": -0.44,
-    "retorno_mediano_pct": -1.15
+    "senales": 9,
+    "acierto_pct": 44.4,
+    "retorno_medio_pct": -0.03,
+    "retorno_mediano_pct": -0.01
    },
    "rebote": {
     "senales": 1,
@@ -8705,9 +8705,9 @@
    },
    "precaucion": {
     "senales": 11,
-    "acierto_pct": 45.5,
-    "retorno_medio_pct": 0.13,
-    "retorno_mediano_pct": 0.2
+    "acierto_pct": 36.4,
+    "retorno_medio_pct": 2.85,
+    "retorno_mediano_pct": 1.14
    }
   },
   "TFC": {
@@ -8964,10 +8964,10 @@
     "retorno_mediano_pct": 10.16
    },
    "precaucion": {
-    "senales": 12,
-    "acierto_pct": 16.7,
-    "retorno_medio_pct": 3.57,
-    "retorno_mediano_pct": 2.2
+    "senales": 13,
+    "acierto_pct": 15.4,
+    "retorno_medio_pct": 3.56,
+    "retorno_mediano_pct": 2.74
    }
   },
   "SJM": {
@@ -9068,10 +9068,10 @@
     "retorno_mediano_pct": -1.0
    },
    "precaucion": {
-    "senales": 6,
-    "acierto_pct": 16.7,
-    "retorno_medio_pct": 4.09,
-    "retorno_mediano_pct": 4.53
+    "senales": 5,
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": 5.68,
+    "retorno_mediano_pct": 5.37
    }
   },
   "RF": {
@@ -9082,10 +9082,10 @@
     "retorno_mediano_pct": 1.15
    },
    "comprar": {
-    "senales": 4,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": -0.25,
-    "retorno_mediano_pct": 0.0
+    "senales": 5,
+    "acierto_pct": 40.0,
+    "retorno_medio_pct": -4.13,
+    "retorno_mediano_pct": -0.13
    },
    "rebote": {
     "senales": 2,
@@ -9432,10 +9432,10 @@
     "retorno_mediano_pct": 4.44
    },
    "precaucion": {
-    "senales": 12,
-    "acierto_pct": 58.3,
-    "retorno_medio_pct": -1.87,
-    "retorno_mediano_pct": -1.74
+    "senales": 11,
+    "acierto_pct": 63.6,
+    "retorno_medio_pct": -2.27,
+    "retorno_mediano_pct": -1.97
    }
   },
   "CPT": {
@@ -10030,10 +10030,10 @@
     "retorno_mediano_pct": -4.85
    },
    "precaucion": {
-    "senales": 10,
-    "acierto_pct": 40.0,
-    "retorno_medio_pct": 1.89,
-    "retorno_mediano_pct": 1.92
+    "senales": 9,
+    "acierto_pct": 44.4,
+    "retorno_medio_pct": 1.74,
+    "retorno_mediano_pct": 1.05
    }
   },
   "SW": {
@@ -10148,10 +10148,10 @@
     "retorno_mediano_pct": 1.62
    },
    "comprar": {
-    "senales": 9,
-    "acierto_pct": 55.6,
-    "retorno_medio_pct": 0.93,
-    "retorno_mediano_pct": 1.88
+    "senales": 8,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": -0.44,
+    "retorno_mediano_pct": -2.41
    },
    "rebote": {
     "senales": 1,
@@ -10290,10 +10290,10 @@
     "retorno_mediano_pct": 1.92
    },
    "precaucion": {
-    "senales": 14,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": -0.46,
-    "retorno_mediano_pct": -0.49
+    "senales": 13,
+    "acierto_pct": 53.8,
+    "retorno_medio_pct": -1.22,
+    "retorno_mediano_pct": -1.46
    }
   },
   "AEE": {
@@ -11318,10 +11318,10 @@
     "retorno_mediano_pct": 1.64
    },
    "comprar": {
-    "senales": 15,
-    "acierto_pct": 46.7,
-    "retorno_medio_pct": 0.44,
-    "retorno_mediano_pct": -1.81
+    "senales": 16,
+    "acierto_pct": 43.8,
+    "retorno_medio_pct": 0.39,
+    "retorno_mediano_pct": -1.06
    },
    "rebote": {
     "senales": 1,
@@ -12072,10 +12072,10 @@
     "retorno_mediano_pct": 1.24
    },
    "comprar": {
-    "senales": 8,
-    "acierto_pct": 25.0,
-    "retorno_medio_pct": -3.22,
-    "retorno_mediano_pct": -3.09
+    "senales": 7,
+    "acierto_pct": 28.6,
+    "retorno_medio_pct": -3.36,
+    "retorno_mediano_pct": -3.7
    },
    "rebote": {
     "senales": 0,
@@ -12144,10 +12144,10 @@
   },
   "OTIS": {
    "base": {
-    "senales": 281,
-    "acierto_pct": 56.2,
+    "senales": 282,
+    "acierto_pct": 56.4,
     "retorno_medio_pct": 0.57,
-    "retorno_mediano_pct": 1.04
+    "retorno_mediano_pct": 1.06
    },
    "comprar": {
     "senales": 3,
@@ -12410,10 +12410,10 @@
     "retorno_mediano_pct": 2.62
    },
    "comprar": {
-    "senales": 12,
-    "acierto_pct": 75.0,
-    "retorno_medio_pct": 2.45,
-    "retorno_mediano_pct": 3.85
+    "senales": 11,
+    "acierto_pct": 72.7,
+    "retorno_medio_pct": 2.27,
+    "retorno_mediano_pct": 3.79
    },
    "rebote": {
     "senales": 1,
@@ -12566,10 +12566,10 @@
     "retorno_mediano_pct": 1.34
    },
    "comprar": {
-    "senales": 10,
-    "acierto_pct": 70.0,
-    "retorno_medio_pct": 2.09,
-    "retorno_mediano_pct": 2.79
+    "senales": 11,
+    "acierto_pct": 72.7,
+    "retorno_medio_pct": 2.27,
+    "retorno_mediano_pct": 3.11
    },
    "rebote": {
     "senales": 1,
@@ -13060,10 +13060,10 @@
     "retorno_mediano_pct": 0.35
    },
    "comprar": {
-    "senales": 13,
-    "acierto_pct": 76.9,
-    "retorno_medio_pct": 2.38,
-    "retorno_mediano_pct": 3.47
+    "senales": 12,
+    "acierto_pct": 75.0,
+    "retorno_medio_pct": 2.28,
+    "retorno_mediano_pct": 3.39
    },
    "rebote": {
     "senales": 0,
@@ -13106,10 +13106,10 @@
   },
   "CARR": {
    "base": {
-    "senales": 281,
-    "acierto_pct": 49.5,
+    "senales": 282,
+    "acierto_pct": 49.6,
     "retorno_medio_pct": 0.91,
-    "retorno_mediano_pct": -0.02
+    "retorno_mediano_pct": -0.01
    },
    "comprar": {
     "senales": 8,
@@ -13150,10 +13150,10 @@
     "retorno_mediano_pct": -9.16
    },
    "precaucion": {
-    "senales": 8,
-    "acierto_pct": 25.0,
-    "retorno_medio_pct": 2.31,
-    "retorno_mediano_pct": 1.61
+    "senales": 7,
+    "acierto_pct": 28.6,
+    "retorno_medio_pct": 0.77,
+    "retorno_mediano_pct": 1.48
    }
   },
   "AMP": {
@@ -13372,10 +13372,10 @@
     "retorno_mediano_pct": 2.42
    },
    "comprar": {
-    "senales": 15,
-    "acierto_pct": 60.0,
-    "retorno_medio_pct": 0.52,
-    "retorno_mediano_pct": 2.24
+    "senales": 16,
+    "acierto_pct": 62.5,
+    "retorno_medio_pct": 1.0,
+    "retorno_mediano_pct": 2.35
    },
    "rebote": {
     "senales": 2,
@@ -13554,10 +13554,10 @@
     "retorno_mediano_pct": 1.35
    },
    "comprar": {
-    "senales": 6,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": 3.54,
-    "retorno_mediano_pct": 3.13
+    "senales": 5,
+    "acierto_pct": 60.0,
+    "retorno_medio_pct": 3.64,
+    "retorno_mediano_pct": 3.22
    },
    "rebote": {
     "senales": 1,
@@ -13583,7 +13583,7 @@
     "senales": 13,
     "acierto_pct": 53.8,
     "retorno_medio_pct": 0.27,
-    "retorno_mediano_pct": 0.75
+    "retorno_mediano_pct": 0.76
    },
    "rebote": {
     "senales": 1,
@@ -13852,10 +13852,10 @@
     "retorno_mediano_pct": 1.45
    },
    "precaucion": {
-    "senales": 14,
-    "acierto_pct": 28.6,
-    "retorno_medio_pct": 5.91,
-    "retorno_mediano_pct": 6.89
+    "senales": 13,
+    "acierto_pct": 30.8,
+    "retorno_medio_pct": 5.8,
+    "retorno_mediano_pct": 6.4
    }
   },
   "GL": {
@@ -14346,10 +14346,10 @@
     "retorno_mediano_pct": -1.04
    },
    "precaucion": {
-    "senales": 14,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": 4.37,
-    "retorno_mediano_pct": 0.78
+    "senales": 13,
+    "acierto_pct": 46.2,
+    "retorno_medio_pct": 4.82,
+    "retorno_mediano_pct": 2.57
    }
   },
   "FTV": {
@@ -14404,32 +14404,6 @@
     "retorno_mediano_pct": 2.43
    }
   },
-  "TECH": {
-   "base": {
-    "senales": 447,
-    "acierto_pct": 55.0,
-    "retorno_medio_pct": 1.06,
-    "retorno_mediano_pct": 0.55
-   },
-   "comprar": {
-    "senales": 11,
-    "acierto_pct": 36.4,
-    "retorno_medio_pct": -0.23,
-    "retorno_mediano_pct": -0.82
-   },
-   "rebote": {
-    "senales": 0,
-    "acierto_pct": null,
-    "retorno_medio_pct": null,
-    "retorno_mediano_pct": null
-   },
-   "precaucion": {
-    "senales": 12,
-    "acierto_pct": 41.7,
-    "retorno_medio_pct": -1.14,
-    "retorno_mediano_pct": 0.04
-   }
-  },
   "NWS": {
    "base": {
     "senales": 447,
@@ -14438,10 +14412,10 @@
     "retorno_mediano_pct": 0.64
    },
    "comprar": {
-    "senales": 13,
-    "acierto_pct": 53.8,
-    "retorno_medio_pct": 1.03,
-    "retorno_mediano_pct": 0.43
+    "senales": 14,
+    "acierto_pct": 57.1,
+    "retorno_medio_pct": 1.18,
+    "retorno_mediano_pct": 1.19
    },
    "rebote": {
     "senales": 1,
@@ -14568,10 +14542,10 @@
     "retorno_mediano_pct": 2.37
    },
    "comprar": {
-    "senales": 9,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": 2.0,
-    "retorno_mediano_pct": 2.54
+    "senales": 8,
+    "acierto_pct": 62.5,
+    "retorno_medio_pct": 1.93,
+    "retorno_mediano_pct": 3.12
    },
    "rebote": {
     "senales": 2,
@@ -15083,41 +15057,41 @@
   "AC.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 53.7,
-    "retorno_medio_pct": 0.84,
-    "retorno_mediano_pct": 0.46
+    "acierto_pct": 54.1,
+    "retorno_medio_pct": 1.04,
+    "retorno_mediano_pct": 0.63
    },
    "comprar": {
-    "senales": 6,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": 5.89,
-    "retorno_mediano_pct": 3.88
+    "senales": 10,
+    "acierto_pct": 40.0,
+    "retorno_medio_pct": 0.06,
+    "retorno_mediano_pct": -0.61
    },
    "rebote": {
     "senales": 1,
     "acierto_pct": 100.0,
-    "retorno_medio_pct": 7.58,
-    "retorno_mediano_pct": 7.58
+    "retorno_medio_pct": 1.25,
+    "retorno_mediano_pct": 1.25
    },
    "precaucion": {
-    "senales": 5,
-    "acierto_pct": 20.0,
-    "retorno_medio_pct": 1.6,
-    "retorno_mediano_pct": 1.83
+    "senales": 3,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": 0.61,
+    "retorno_mediano_pct": 2.14
    }
   },
   "FEMSAUBD.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 55.5,
-    "retorno_medio_pct": 0.66,
-    "retorno_mediano_pct": 0.82
+    "acierto_pct": 56.2,
+    "retorno_medio_pct": 0.82,
+    "retorno_mediano_pct": 0.76
    },
    "comprar": {
-    "senales": 3,
-    "acierto_pct": 33.3,
-    "retorno_medio_pct": -4.55,
-    "retorno_mediano_pct": -3.49
+    "senales": 8,
+    "acierto_pct": 37.5,
+    "retorno_medio_pct": -0.91,
+    "retorno_mediano_pct": -1.37
    },
    "rebote": {
     "senales": 0,
@@ -15126,24 +15100,24 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 5,
-    "acierto_pct": 40.0,
-    "retorno_medio_pct": -1.78,
-    "retorno_mediano_pct": 0.28
+    "senales": 8,
+    "acierto_pct": 62.5,
+    "retorno_medio_pct": -1.18,
+    "retorno_mediano_pct": -2.66
    }
   },
   "LACOMERUBC.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 51.2,
-    "retorno_medio_pct": 0.6,
-    "retorno_mediano_pct": 0.16
+    "acierto_pct": 49.2,
+    "retorno_medio_pct": 0.71,
+    "retorno_mediano_pct": 0.0
    },
    "comprar": {
-    "senales": 9,
-    "acierto_pct": 44.4,
-    "retorno_medio_pct": -0.99,
-    "retorno_mediano_pct": -2.7
+    "senales": 8,
+    "acierto_pct": 25.0,
+    "retorno_medio_pct": -2.14,
+    "retorno_mediano_pct": -1.31
    },
    "rebote": {
     "senales": 0,
@@ -15152,18 +15126,18 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 1,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": -0.92,
-    "retorno_mediano_pct": -0.92
+    "senales": 2,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 0.04,
+    "retorno_mediano_pct": 0.04
    }
   },
   "CUERVO.MX": {
    "base": {
-    "senales": 437,
-    "acierto_pct": 48.1,
-    "retorno_medio_pct": -0.4,
-    "retorno_mediano_pct": -0.73
+    "senales": 438,
+    "acierto_pct": 48.2,
+    "retorno_medio_pct": -0.38,
+    "retorno_mediano_pct": -0.66
    },
    "comprar": {
     "senales": 3,
@@ -15187,15 +15161,15 @@
   "GFINBURO.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 47.2,
-    "retorno_medio_pct": 0.71,
-    "retorno_mediano_pct": -0.52
+    "acierto_pct": 50.8,
+    "retorno_medio_pct": 0.72,
+    "retorno_mediano_pct": 0.12
    },
    "comprar": {
-    "senales": 8,
-    "acierto_pct": 25.0,
-    "retorno_medio_pct": -4.35,
-    "retorno_mediano_pct": -2.84
+    "senales": 6,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 4.58,
+    "retorno_mediano_pct": -1.1
    },
    "rebote": {
     "senales": 0,
@@ -15205,42 +15179,42 @@
    },
    "precaucion": {
     "senales": 6,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": -3.26,
-    "retorno_mediano_pct": -1.82
+    "acierto_pct": 16.7,
+    "retorno_medio_pct": 6.07,
+    "retorno_mediano_pct": 3.91
    }
   },
   "MFRISCOA-1.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 43.4,
-    "retorno_medio_pct": 2.66,
-    "retorno_mediano_pct": -1.43
+    "acierto_pct": 44.3,
+    "retorno_medio_pct": 2.31,
+    "retorno_mediano_pct": -1.31
    },
    "comprar": {
-    "senales": 2,
+    "senales": 1,
     "acierto_pct": 100.0,
-    "retorno_medio_pct": 7.19,
-    "retorno_mediano_pct": 7.19
+    "retorno_medio_pct": 2.8,
+    "retorno_mediano_pct": 2.8
    },
    "rebote": {
     "senales": 2,
     "acierto_pct": 100.0,
-    "retorno_medio_pct": 9.14,
-    "retorno_mediano_pct": 9.14
+    "retorno_medio_pct": 7.17,
+    "retorno_mediano_pct": 7.17
    },
    "precaucion": {
-    "senales": 6,
-    "acierto_pct": 83.3,
-    "retorno_medio_pct": -9.57,
-    "retorno_mediano_pct": -8.62
+    "senales": 4,
+    "acierto_pct": 75.0,
+    "retorno_medio_pct": -6.35,
+    "retorno_mediano_pct": -6.93
    }
   },
   "IDEALB-1.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 23.9,
-    "retorno_medio_pct": 0.61,
+    "acierto_pct": 22.6,
+    "retorno_medio_pct": 0.73,
     "retorno_mediano_pct": 0.0
    },
    "comprar": {
@@ -15251,29 +15225,29 @@
    },
    "rebote": {
     "senales": 41,
-    "acierto_pct": 14.6,
-    "retorno_medio_pct": 0.39,
+    "acierto_pct": 12.2,
+    "retorno_medio_pct": 0.22,
     "retorno_mediano_pct": 0.0
    },
    "precaucion": {
     "senales": 1,
-    "acierto_pct": 0.0,
-    "retorno_medio_pct": 5.34,
-    "retorno_mediano_pct": 5.34
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": -1.77,
+    "retorno_mediano_pct": -1.77
    }
   },
   "BOLSAA.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 54.8,
-    "retorno_medio_pct": 0.76,
-    "retorno_mediano_pct": 0.51
+    "acierto_pct": 56.2,
+    "retorno_medio_pct": 0.8,
+    "retorno_mediano_pct": 0.93
    },
    "comprar": {
-    "senales": 4,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": -0.99,
-    "retorno_mediano_pct": -0.03
+    "senales": 5,
+    "acierto_pct": 80.0,
+    "retorno_medio_pct": 5.25,
+    "retorno_mediano_pct": 0.4
    },
    "rebote": {
     "senales": 0,
@@ -15282,154 +15256,24 @@
     "retorno_mediano_pct": null
    },
    "precaucion": {
-    "senales": 5,
-    "acierto_pct": 40.0,
-    "retorno_medio_pct": 3.73,
-    "retorno_mediano_pct": 4.69
+    "senales": 6,
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": 0.91,
+    "retorno_mediano_pct": 1.2
    }
   },
   "Q.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 58.2,
+    "acierto_pct": 59.1,
     "retorno_medio_pct": 2.34,
-    "retorno_mediano_pct": 1.13
-   },
-   "comprar": {
-    "senales": 9,
-    "acierto_pct": 44.4,
-    "retorno_medio_pct": -1.14,
-    "retorno_mediano_pct": -2.46
-   },
-   "rebote": {
-    "senales": 0,
-    "acierto_pct": null,
-    "retorno_medio_pct": null,
-    "retorno_mediano_pct": null
-   },
-   "precaucion": {
-    "senales": 6,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": -2.27,
-    "retorno_mediano_pct": -2.73
-   }
-  },
-  "ASURB.MX": {
-   "base": {
-    "senales": 447,
-    "acierto_pct": 53.9,
-    "retorno_medio_pct": 1.05,
-    "retorno_mediano_pct": 0.41
-   },
-   "comprar": {
-    "senales": 7,
-    "acierto_pct": 71.4,
-    "retorno_medio_pct": 4.62,
-    "retorno_mediano_pct": 7.52
-   },
-   "rebote": {
-    "senales": 0,
-    "acierto_pct": null,
-    "retorno_medio_pct": null,
-    "retorno_mediano_pct": null
-   },
-   "precaucion": {
-    "senales": 5,
-    "acierto_pct": 40.0,
-    "retorno_medio_pct": 1.34,
-    "retorno_mediano_pct": 2.01
-   }
-  },
-  "GAPB.MX": {
-   "base": {
-    "senales": 447,
-    "acierto_pct": 57.3,
-    "retorno_medio_pct": 1.68,
-    "retorno_mediano_pct": 1.68
-   },
-   "comprar": {
-    "senales": 9,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": 1.69,
-    "retorno_mediano_pct": 3.0
-   },
-   "rebote": {
-    "senales": 1,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": 0.31,
-    "retorno_mediano_pct": 0.31
-   },
-   "precaucion": {
-    "senales": 2,
-    "acierto_pct": 50.0,
-    "retorno_medio_pct": 8.76,
-    "retorno_mediano_pct": 8.76
-   }
-  },
-  "OMAB.MX": {
-   "base": {
-    "senales": 447,
-    "acierto_pct": 60.0,
-    "retorno_medio_pct": 1.85,
-    "retorno_mediano_pct": 1.89
-   },
-   "comprar": {
-    "senales": 5,
-    "acierto_pct": 80.0,
-    "retorno_medio_pct": 5.99,
-    "retorno_mediano_pct": 4.83
-   },
-   "rebote": {
-    "senales": 0,
-    "acierto_pct": null,
-    "retorno_medio_pct": null,
-    "retorno_mediano_pct": null
-   },
-   "precaucion": {
-    "senales": 6,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": 5.55,
-    "retorno_mediano_pct": -0.81
-   }
-  },
-  "PINFRA.MX": {
-   "base": {
-    "senales": 447,
-    "acierto_pct": 53.7,
-    "retorno_medio_pct": 0.82,
-    "retorno_mediano_pct": 0.29
-   },
-   "comprar": {
-    "senales": 5,
-    "acierto_pct": 60.0,
-    "retorno_medio_pct": 3.86,
-    "retorno_mediano_pct": 4.25
-   },
-   "rebote": {
-    "senales": 1,
-    "acierto_pct": 100.0,
-    "retorno_medio_pct": 7.46,
-    "retorno_mediano_pct": 7.46
-   },
-   "precaucion": {
-    "senales": 8,
-    "acierto_pct": 37.5,
-    "retorno_medio_pct": 3.78,
-    "retorno_mediano_pct": 1.99
-   }
-  },
-  "MEGACPO.MX": {
-   "base": {
-    "senales": 447,
-    "acierto_pct": 48.5,
-    "retorno_medio_pct": 0.26,
-    "retorno_mediano_pct": -0.31
+    "retorno_mediano_pct": 1.22
    },
    "comprar": {
     "senales": 3,
     "acierto_pct": 33.3,
-    "retorno_medio_pct": -5.77,
-    "retorno_mediano_pct": -9.29
+    "retorno_medio_pct": 1.54,
+    "retorno_mediano_pct": -1.14
    },
    "rebote": {
     "senales": 0,
@@ -15440,34 +15284,164 @@
    "precaucion": {
     "senales": 4,
     "acierto_pct": 25.0,
-    "retorno_medio_pct": 8.01,
-    "retorno_mediano_pct": 7.54
+    "retorno_medio_pct": -1.2,
+    "retorno_mediano_pct": 0.56
+   }
+  },
+  "ASURB.MX": {
+   "base": {
+    "senales": 447,
+    "acierto_pct": 54.8,
+    "retorno_medio_pct": 0.91,
+    "retorno_mediano_pct": 0.88
+   },
+   "comprar": {
+    "senales": 9,
+    "acierto_pct": 55.6,
+    "retorno_medio_pct": 1.23,
+    "retorno_mediano_pct": 0.32
+   },
+   "rebote": {
+    "senales": 0,
+    "acierto_pct": null,
+    "retorno_medio_pct": null,
+    "retorno_mediano_pct": null
+   },
+   "precaucion": {
+    "senales": 5,
+    "acierto_pct": 60.0,
+    "retorno_medio_pct": -2.97,
+    "retorno_mediano_pct": -7.19
+   }
+  },
+  "GAPB.MX": {
+   "base": {
+    "senales": 447,
+    "acierto_pct": 55.7,
+    "retorno_medio_pct": 1.63,
+    "retorno_mediano_pct": 1.53
+   },
+   "comprar": {
+    "senales": 11,
+    "acierto_pct": 54.5,
+    "retorno_medio_pct": 0.35,
+    "retorno_mediano_pct": 3.83
+   },
+   "rebote": {
+    "senales": 0,
+    "acierto_pct": null,
+    "retorno_medio_pct": null,
+    "retorno_mediano_pct": null
+   },
+   "precaucion": {
+    "senales": 3,
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": -4.02,
+    "retorno_mediano_pct": -4.19
+   }
+  },
+  "OMAB.MX": {
+   "base": {
+    "senales": 447,
+    "acierto_pct": 58.6,
+    "retorno_medio_pct": 1.73,
+    "retorno_mediano_pct": 1.76
+   },
+   "comprar": {
+    "senales": 4,
+    "acierto_pct": 75.0,
+    "retorno_medio_pct": 5.38,
+    "retorno_mediano_pct": 4.08
+   },
+   "rebote": {
+    "senales": 1,
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": -14.11,
+    "retorno_mediano_pct": -14.11
+   },
+   "precaucion": {
+    "senales": 7,
+    "acierto_pct": 57.1,
+    "retorno_medio_pct": 3.15,
+    "retorno_mediano_pct": -0.15
+   }
+  },
+  "PINFRA.MX": {
+   "base": {
+    "senales": 447,
+    "acierto_pct": 54.6,
+    "retorno_medio_pct": 0.83,
+    "retorno_mediano_pct": 0.58
+   },
+   "comprar": {
+    "senales": 5,
+    "acierto_pct": 0.0,
+    "retorno_medio_pct": -4.41,
+    "retorno_mediano_pct": -3.53
+   },
+   "rebote": {
+    "senales": 0,
+    "acierto_pct": null,
+    "retorno_medio_pct": null,
+    "retorno_mediano_pct": null
+   },
+   "precaucion": {
+    "senales": 8,
+    "acierto_pct": 12.5,
+    "retorno_medio_pct": 7.68,
+    "retorno_mediano_pct": 7.36
+   }
+  },
+  "MEGACPO.MX": {
+   "base": {
+    "senales": 447,
+    "acierto_pct": 49.9,
+    "retorno_medio_pct": 0.34,
+    "retorno_mediano_pct": 0.0
+   },
+   "comprar": {
+    "senales": 3,
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": 6.83,
+    "retorno_mediano_pct": 4.14
+   },
+   "rebote": {
+    "senales": 1,
+    "acierto_pct": 100.0,
+    "retorno_medio_pct": 0.74,
+    "retorno_mediano_pct": 0.74
+   },
+   "precaucion": {
+    "senales": 7,
+    "acierto_pct": 42.9,
+    "retorno_medio_pct": 3.01,
+    "retorno_mediano_pct": 4.73
    }
   },
   "GCC.MX": {
    "base": {
     "senales": 447,
-    "acierto_pct": 53.9,
-    "retorno_medio_pct": 1.01,
-    "retorno_mediano_pct": 0.51
+    "acierto_pct": 53.2,
+    "retorno_medio_pct": 0.94,
+    "retorno_mediano_pct": 0.59
    },
    "comprar": {
-    "senales": 10,
-    "acierto_pct": 40.0,
-    "retorno_medio_pct": 0.46,
-    "retorno_mediano_pct": -1.19
+    "senales": 8,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 1.97,
+    "retorno_mediano_pct": -0.63
    },
    "rebote": {
     "senales": 3,
-    "acierto_pct": 66.7,
-    "retorno_medio_pct": 0.48,
-    "retorno_mediano_pct": 0.38
+    "acierto_pct": 33.3,
+    "retorno_medio_pct": 1.53,
+    "retorno_mediano_pct": -0.05
    },
    "precaucion": {
-    "senales": 7,
-    "acierto_pct": 71.4,
-    "retorno_medio_pct": -2.78,
-    "retorno_mediano_pct": -6.09
+    "senales": 10,
+    "acierto_pct": 50.0,
+    "retorno_medio_pct": 2.36,
+    "retorno_mediano_pct": 2.24
    }
   },
   "NYT": {
