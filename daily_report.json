@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:57:35.674656-06:00",
+  "generated_at": "2026-12-27T10:33:59.141061-06:00",
   "report": {
     "comprar": [],
     "rebote": [],
@@ -1647,7 +1647,7 @@
         "sector": "Industria",
         "price": 107.52999877929688,
         "trend": "alcista",
-        "support": 103.25904838684603,
+        "support": 103.25904105105039,
         "resistance": 110.37866164479678,
         "score": 1,
         "reasons": [
@@ -1989,17 +1989,47 @@
         ]
       },
       {
+        "ticker": "ETH-USD",
+        "name": "Ethereum",
+        "sector": "Criptomonedas",
+        "price": 1597.31005859375,
+        "trend": "bajista",
+        "support": 1538.6019287109375,
+        "resistance": 1722.6072998046875,
+        "score": 0,
+        "reasons": [
+          "Tendencia semanal bajista",
+          "Precio a menos de 1 ATR del soporte (3.68%)",
+          "Precio abajo de su media de 200 días"
+        ]
+      },
+      {
         "ticker": "XLM-USD",
         "name": "Stellar Lumens",
         "sector": "Criptomonedas",
-        "price": 0.11607100069522858,
+        "price": 0.11506800353527069,
         "trend": "bajista",
         "support": 0.11174099892377853,
         "resistance": 0.126133993268013,
         "score": 0,
         "reasons": [
           "Tendencia semanal bajista",
-          "Precio a menos de 1 ATR del soporte (3.73%)",
+          "Precio a menos de 1 ATR del soporte (2.89%)",
+          "Precio abajo de su media de 200 días"
+        ]
+      },
+      {
+        "ticker": "ADA-USD",
+        "name": "Cardano",
+        "sector": "Criptomonedas",
+        "price": 0.12592999637126923,
+        "trend": "bajista",
+        "support": 0.12190999835729599,
+        "resistance": 0.13317400217056274,
+        "score": 0,
+        "reasons": [
+          "Tendencia semanal bajista",
+          "Precio a menos de 1 ATR del soporte (3.19%)",
           "Precio abajo de su media de 200 días"
         ]
       },
@@ -2886,8 +2916,8 @@
         "sector": "Retail / Comercio",
         "price": 110.11000061035156,
         "trend": "alcista",
-        "support": 85.36467661087632,
-        "resistance": 112.67582757677,
+        "support": 85.3646691279671,
+        "resistance": 112.67581969990617,
         "score": 0,
         "reasons": [
           "Tendencia semanal alcista",
@@ -4981,39 +5011,10 @@
         ]
       },
       {
-        "ticker": "ETH-USD",
-        "name": "Ethereum",
-        "sector": "Criptomonedas",
-        "price": 1573.219970703125,
-        "trend": "bajista",
-        "support": 1538.6019287109375,
-        "resistance": 1588.0789794921875,
-        "score": -1,
-        "reasons": [
-          "Tendencia semanal bajista",
-          "Precio abajo de su media de 200 días"
-        ]
-      },
-      {
-        "ticker": "ADA-USD",
-        "name": "Cardano",
-        "sector": "Criptomonedas",
-        "price": 0.12700000405311584,
-        "trend": "bajista",
-        "support": 0.12190999835729599,
-        "resistance": 0.13317400217056274,
-        "score": -1,
-        "reasons": [
-          "Tendencia semanal bajista",
-          "Precio abajo de su media de 200 días",
-          "Volumen relativo 1.04× su promedio de 20 días"
-        ]
-      },
-      {
         "ticker": "BNB-USD",
         "name": "BNB (Binance)",
         "sector": "Criptomonedas",
-        "price": 466.1300048828125,
+        "price": 469.70001220703125,
         "trend": "bajista",
         "support": 415.9704895019531,
         "resistance": 566.8732299804688,
@@ -5027,7 +5028,7 @@
         "ticker": "DOGE-USD",
         "name": "Dogecoin",
         "sector": "Criptomonedas",
-        "price": 0.04926000162959099,
+        "price": 0.04859999939799309,
         "trend": "bajista",
         "support": 0.046751998364925385,
         "resistance": 0.0508820004761219,
@@ -5041,7 +5042,7 @@
         "ticker": "AVAX-USD",
         "name": "Avalanche",
         "sector": "Criptomonedas",
-        "price": 5.71999979019165,
+        "price": 5.771999835968018,
         "trend": "bajista",
         "support": 5.538113117218018,
         "resistance": 5.965724945068359,
@@ -7035,64 +7036,64 @@
         "ticker": "BTC-USD",
         "name": "Bitcoin",
         "sector": "Criptomonedas",
-        "price": 49314.94921875,
+        "price": 49902.66015625,
         "trend": "bajista",
         "support": 42477.92578125,
         "resistance": 51023.44921875,
         "score": -2,
         "reasons": [
           "Tendencia semanal bajista",
-          "Precio a menos de 1 ATR de la resistencia (3.46%)",
+          "Precio a menos de 1 ATR de la resistencia (2.25%)",
           "Precio abajo de su media de 200 días",
-          "No confirma «precaución»: volumen relativo bajo (0.85×)"
+          "No confirma «precaución»: volumen relativo bajo (0.56×)"
         ]
       },
       {
         "ticker": "XRP-USD",
         "name": "XRP (Ripple)",
         "sector": "Criptomonedas",
-        "price": 0.8050000071525574,
+        "price": 0.8033000230789185,
         "trend": "bajista",
         "support": 0.7352309823036194,
         "resistance": 0.8313459753990173,
         "score": -2,
         "reasons": [
           "Tendencia semanal bajista",
-          "Precio a menos de 1 ATR de la resistencia (3.27%)",
+          "Precio a menos de 1 ATR de la resistencia (3.49%)",
           "Precio abajo de su media de 200 días",
-          "No confirma «precaución»: volumen relativo bajo (0.75×)"
+          "No confirma «precaución»: volumen relativo bajo (0.49×)"
         ]
       },
       {
         "ticker": "HBAR-USD",
         "name": "Hedera",
         "sector": "Criptomonedas",
-        "price": 0.04692000150680542,
+        "price": 0.047449998557567596,
         "trend": "bajista",
         "support": 0.04389699921011925,
         "resistance": 0.048503998667001724,
         "score": -2,
         "reasons": [
           "Tendencia semanal bajista",
-          "Precio a menos de 1 ATR de la resistencia (3.38%)",
+          "Precio a menos de 1 ATR de la resistencia (2.22%)",
           "Precio abajo de su media de 200 días",
-          "No confirma «precaución»: volumen relativo bajo (0.49×)"
+          "No confirma «precaución»: volumen relativo bajo (0.43×)"
         ]
       },
       {
         "ticker": "SOL-USD",
         "name": "Solana",
         "sector": "Criptomonedas",
-        "price": 59.970001220703125,
+        "price": 60.72999954223633,
         "trend": "bajista",
         "support": 56.50836181640625,
         "resistance": 63.20268249511719,
         "score": -2,
         "reasons": [
           "Tendencia semanal bajista",
-          "Precio a menos de 1 ATR de la resistencia (5.39%)",
+          "Precio a menos de 1 ATR de la resistencia (4.07%)",
           "Precio abajo de su media de 200 días",
-          "No confirma «precaución»: volumen relativo bajo (0.66×)"
+          "No confirma «precaución»: volumen relativo bajo (0.45×)"
         ]
       },
       {
@@ -7470,7 +7471,7 @@
         "price": 49.68000030517578,
         "trend": "bajista",
         "support": 48.40999984741211,
-        "resistance": 50.22640425847396,
+        "resistance": 50.22640036720968,
         "score": -2,
         "reasons": [
           "Tendencia semanal bajista",
@@ -8173,12 +8174,12 @@
     ]
   },
   "noticias": {
-    "titulares_nuevos": 307,
-    "titulares_14_dias": 3316,
+    "titulares_nuevos": 281,
+    "titulares_14_dias": 3308,
     "instrumentos_con_noticias": 100,
     "fuentes": {
       "https://www.eleconomista.com.mx/rss/ultimas-noticias": "100 titulares",
-      "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml": "87 titulares",
+      "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml": "61 titulares",
       "https://expansion.mx/rss": "45 titulares",
       "https://elceo.com/feed/": "10 titulares",
       "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss": "20 titulares",
